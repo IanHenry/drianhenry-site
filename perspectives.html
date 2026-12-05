@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Dr Ian Henry">
+<meta name="keywords" content="AI in drug discovery, data strategy R&amp;D, FAIR data, digital transformation pharma, translational medicine">
+<meta name="description" content="What Dr Ian Henry has learned about data and AI in drug discovery: data before models, fixing the whole R&amp;D funnel, AI that helps people judge, and data scientists inside project teams.">
+
+<title>Perspectives – Dr Ian Henry – Dr Ian Henry</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<link href="./images/favicon.ico" rel="icon">
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-67728bc39700800750ff61cafd228fcc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Dr Ian Henry",
+  "url": "https://drianhenry.co.uk",
+  "sameAs": [
+    "https://www.linkedin.com/in/ian-henry-a0348515/"
+  ]
+}
+</script>
+
+<!-- intentionally empty — GA is handled by _cookie_consent.html -->
+
+<link rel="apple-touch-icon" sizes="180x180" href="./images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./images/favicon-16x16.png">
+<link rel="manifest" href="./images/site.webmanifest">
+<meta name="theme-color" content="#0b1724">
+
+
+
+<link rel="stylesheet" href="_theme/_base.css">
+<link rel="stylesheet" href="_theme/_colors.css">
+<meta name="twitter:title" content="Perspectives – Dr Ian Henry – Dr Ian Henry">
+<meta name="twitter:description" content="What Dr Ian Henry has learned about data and AI in drug discovery: data before models, fixing the whole R&amp;D funnel, AI that helps people judge, and data scientists inside project teams.">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/mark.png" alt="Dr Ian Henry logo" class="navbar-logo light-content">
+    <img src="./images/mark.png" alt="Dr Ian Henry logo" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Dr Ian Henry</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">Profile</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./perspectives.html" aria-current="page"> 
+<span class="menu-text">Perspectives</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-work-with-me" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Work with me</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-work-with-me">    
+        <li>
+    <a class="dropdown-item" href="https://consulting.drianhenry.co.uk">
+ <span class="dropdown-text">Consulting</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://coaching.drianhenry.co.uk">
+ <span class="dropdown-text">Coaching</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://tutoring.drianhenry.co.uk">
+ <span class="dropdown-text">Tutoring</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">Perspectives – Dr Ian Henry</h1></header>
+
+<header id="title-block-header">
+
+<p class="author">Dr Ian Henry</p>
+
+</header>
+
+
+<div class="hero hero-v2">
+<p><span class="role">Perspectives</span></p>
+<section id="what-ive-learned-about-data-and-ai-in-drug-discovery" class="level1">
+<h1>What I’ve learned about data and AI in drug discovery</h1>
+<p><span class="lede">I’ve spent twenty years on both sides: running research computing for 400 scientists at a Max Planck institute, then leading data science in pharma R&amp;D. My MBA asked why data and AI so often fail to make R&amp;D faster. This is where I’ve landed. My views, nobody else’s.</span></p>
+</section>
+</div>
+<figure class="flow-fig figure" id="flow">
+<div class="flow-top">
+<div class="flow-controls" role="group" aria-label="Choose a scenario">
+<button type="button" data-s="today" aria-pressed="true">As it is</button>
+<button type="button" data-s="ideas" aria-pressed="false">Speed up finding ideas</button>
+<button type="button" data-s="all" aria-pressed="false">Strengthen every stage</button>
+</div>
+<p class="flow-stats" aria-live="polite"><span class="flow-num" id="flow-num">0</span> <span><span id="flow-words">candidates reached testing in people after 0 months</span><span class="flow-base" id="flow-base"></span></span></p>
+</div>
+<div class="band-scroll">
+<svg viewbox="0 100 1000 280" role="img" aria-labelledby="flow-title">
+<title id="flow-title">An animated model of four R&amp;D stages. Ideas queue up in front of each stage; the piles show where work gets stuck.</title>
+<g id="flow-static"></g><g id="flow-dots"></g>
+</svg>
+</div>
+<p class="swipe-hint" aria-hidden="true">Swipe to see all four stages</p>
+<figcaption><span class="fig-title">Figure 1. Speeding up one step rarely speeds up the whole.</span> Each stage can only handle so much at once, and the piles show where ideas wait. Speed up idea finding on its own and the queue just moves to the next stage. Strengthen every stage and more reaches patients. An illustrative model, not real data.</figcaption>
+</figure>
+<script>
+(function () {
+  var root = document.getElementById('flow'); if (!root) return;
+  var NS = 'http://www.w3.org/2000/svg';
+  var stat = document.getElementById('flow-static'), dotsG = document.getElementById('flow-dots');
+  var numEl = document.getElementById('flow-num'), wordsEl = document.getElementById('flow-words');
+  var X0 = [40, 290, 540, 790], PW = 170, PY = 270, PH = 44, MID = PY + PH / 2;
+  var NAMES = ['Find ideas', 'Choose', 'Develop', 'Test in people'];
+  var COLS = 12, GAP = 14, ROWS = 10;
+  function el(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); (parent || stat).appendChild(e); return e; }
+  for (var i = 0; i < 4; i++) {
+    el('rect', { x: X0[i], y: PY, width: PW, height: PH, rx: 22, 'class': 'pipe' });
+    el('text', { x: X0[i] + PW / 2, y: PY + PH + 30, 'class': 'pipe-label' }).textContent = NAMES[i];
+    if (i < 3) el('path', { d: 'M' + (X0[i] + PW + 30) + ' ' + (MID - 8) + ' l10 8 l-10 8', 'class': 'pipe-arrow' });
+  }
+  var over = [0, 1, 2, 3].map(function (i) { var t = el('text', { x: X0[i] + 4, y: PY - 14 - ROWS * GAP, 'class': 'over' }); return t; });
+  var SC = {
+    today: { every: 6, st: [{ c: 2, T: 10 }, { c: 2, T: 12, pass: 0.6 }, { c: 1, T: 14 }, { c: 1, T: 20 }] },
+    ideas: { every: 2, st: [{ c: 6, T: 10 }, { c: 2, T: 12, pass: 0.6 }, { c: 1, T: 14 }, { c: 1, T: 20 }] },
+    all:   { every: 3, st: [{ c: 4, T: 10 }, { c: 4, T: 10, pass: 0.45 }, { c: 3, T: 12 }, { c: 3, T: 16 }] }
+  };
+  var s, q, svc, ghosts, done, tick, seed;
+  function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+  function reset(name) { s = SC[name]; q = [0, 0, 0, 0]; svc = [[], [], [], []]; ghosts = []; done = 0; tick = 0; seed = 42; }
+  function step() {
+    tick++;
+    if (tick % s.every === 0) q[0]++;
+    for (var i = 3; i >= 0; i--) {
+      var keep = [];
+      for (var j = 0; j < svc[i].length; j++) {
+        var it = svc[i][j];
+        if (tick - it.t0 >= s.st[i].T) {
+          var ok = !s.st[i].pass || rnd() < s.st[i].pass;
+          if (!ok) ghosts.push({ x: X0[i] + PW, y: MID, kind: 'drop', t0: tick });
+          else if (i === 3) { done++; ghosts.push({ x: X0[i] + PW, y: MID, kind: 'exit', t0: tick }); }
+          else q[i + 1]++;
+        } else keep.push(it);
+      }
+      svc[i] = keep;
+      while (svc[i].length < s.st[i].c && q[i] > 0) { q[i]--; svc[i].push({ t0: tick, lane: svc[i].length }); }
+    }
+    ghosts = ghosts.filter(function (g) { return tick - g.t0 < 10; });
+  }
+  var pool = [];
+  function dot(n) { while (pool.length <= n) { pool.push(el('circle', { r: 4.6 }, dotsG)); } return pool[n]; }
+  function draw(frac) {
+    var n = 0, i, k;
+    for (i = 0; i < 4; i++) {
+      var shown = Math.min(q[i], COLS * ROWS);
+      for (k = 0; k < shown; k++) {
+        var c = dot(n++), col = k % COLS, row = Math.floor(k / COLS);
+        c.setAttribute('cx', X0[i] + 12 + col * GAP); c.setAttribute('cy', PY - 14 - row * GAP);
+        c.setAttribute('class', 'd-wait'); c.style.opacity = 1;
+      }
+      over[i].textContent = q[i] > shown ? '+' + (q[i] - shown) + ' more waiting' : '';
+      var lanes = s.st[i].c;
+      for (k = 0; k < svc[i].length; k++) {
+        var it = svc[i][k], p = Math.min(1, (tick - it.t0 + frac) / s.st[i].T);
+        var c2 = dot(n++);
+        var ly = lanes > 1 ? MID - 10 + (it.lane % 3) * 10 : MID;
+        c2.setAttribute('cx', X0[i] + 16 + p * (PW - 32)); c2.setAttribute('cy', ly);
+        c2.setAttribute('class', 'd-move'); c2.style.opacity = 1;
+      }
+    }
+    for (k = 0; k < ghosts.length; k++) {
+      var g = ghosts[k], a = Math.min(1, (tick - g.t0 + frac) / 10), c3 = dot(n++);
+      if (g.kind === 'drop') { c3.setAttribute('cx', g.x - 20); c3.setAttribute('cy', g.y + 12 + a * 46); c3.setAttribute('class', 'd-drop'); }
+      else { c3.setAttribute('cx', g.x + a * 36); c3.setAttribute('cy', g.y); c3.setAttribute('class', 'd-exit'); }
+      c3.style.opacity = 1 - a;
+    }
+    for (k = n; k < pool.length; k++) pool[k].style.opacity = 0;
+    var months = Math.floor(tick / 10);
+    var nTxt = String(done);
+    if (numEl.textContent !== nTxt) numEl.textContent = nTxt;
+    var w = (done === 1 ? 'candidate' : 'candidates') + ' reached testing in people after ' + months + ' months';
+    if (wordsEl.textContent !== w) wordsEl.textContent = w;
+  }
+  reset('today'); while (tick < 480) step(); var BASE = done;
+  var baseEl = document.getElementById('flow-base'), current = 'today';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var running = false, last = 0, acc = 0, STEP = 60, LIMIT = 480;
+  function frame(t) {
+    if (!running) return;
+    if (!last) last = t; acc += t - last; last = t;
+    while (acc >= STEP) { acc -= STEP; if (tick < LIMIT) step(); }
+    draw(tick < LIMIT ? acc / STEP : 0);
+    requestAnimationFrame(frame);
+  }
+  function choose(name) {
+    reset(name); current = name;
+    baseEl.textContent = name === 'today' ? '' : 'As it is: ' + BASE + ' by month 48';
+    root.querySelectorAll('.flow-controls button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-s') === name ? 'true' : 'false'); });
+    if (reduce) { while (tick < LIMIT) step(); draw(0); }
+  }
+  root.querySelectorAll('.flow-controls button').forEach(function (b) { b.addEventListener('click', function () { choose(b.getAttribute('data-s')); }); });
+  choose('today');
+  if (reduce) return;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !running) { running = true; last = 0; requestAnimationFrame(frame); } else if (!e.isIntersecting) running = false; }); }, { threshold: 0.2 }).observe(root);
+  } else { running = true; requestAnimationFrame(frame); }
+})();
+</script>
+
+<section id="six-lessons" class="level2 block">
+<h2 class="anchored" data-anchor-id="six-lessons">Six lessons</h2>
+<div class="cap-grid">
+<section id="data-before-models" class="level3 cap">
+<h3 class="anchored" data-anchor-id="data-before-models">Data before models</h3>
+<p>A model can only find what’s in the data you give it. It’s tempting to aim AI at the disease areas where data is thinnest, because that’s where the need feels greatest. Making data findable and reusable, with consent that patients and scientists both understand, isn’t exciting work. Everything else depends on it.</p>
+</section>
+<section id="fix-the-whole-funnel" class="level3 cap">
+<h3 class="anchored" data-anchor-id="fix-the-whole-funnel">Fix the whole funnel</h3>
+<p>Speed up one step and the queue moves to the next. Faster molecule design means more molecules waiting to be made. More targets means more targets waiting to be validated. Figure 1 shows the effect.</p>
+</section>
+<section id="ai-helps-people-judge" class="level3 cap">
+<h3 class="anchored" data-anchor-id="ai-helps-people-judge">AI helps people judge</h3>
+<p>There’s no formula for a good target or a good biomarker: too many criteria, none with a fixed weight. What works is the machine surfacing patterns and an experienced scientist deciding what’s worth chasing. I like both roles written down, so nobody mistakes a ranking for a decision.</p>
+</section>
+<section id="put-data-scientists-in-the-team" class="level3 cap">
+<h3 class="anchored" data-anchor-id="put-data-scientists-in-the-team">Put data scientists in the team</h3>
+<p>A central data group can end up building answers and then looking for questions. Put data scientists in the project team, at the table when decisions get made, and the work changes. At Max Planck, the projects that went best had a computational person in the first meeting.</p>
+</section>
+<section id="check-what-you-already-have" class="level3 cap">
+<h3 class="anchored" data-anchor-id="check-what-you-already-have">Check what you already have</h3>
+<p>Before you build, buy or partner, find out what expertise and data already exist inside the organisation. In any large organisation it’s easy to miss what a team two floors up already does.</p>
+</section>
+<section id="measure-what-you-want-more-of" class="level3 cap">
+<h3 class="anchored" data-anchor-id="measure-what-you-want-more-of">Measure what you want more of</h3>
+<p>If a programme is judged on cost alone, anything new that adds complexity gets cut, however promising. Patient experience and what the team learned deserve a line on the scorecard too.</p>
+</section>
+</div>
+</section>
+<figure class="research-band framework-fig figure">
+<div class="band-scroll">
+<svg viewbox="0 0 1000 330" role="img" aria-labelledby="fw2-title"><title id="fw2-title">Four R&amp;D stages, from finding ideas to testing in people, all resting on three foundations: connected data, skills in every team, and one joined-up plan. An arrow shows learning from later stages feeding the next round of ideas.</title>
+<path class="fw-loop" d="M870 64 C860 24, 160 24, 150 58"></path><path class="fw-loop-head" d="M141 48 L150 62 L160 49"></path>
+<text class="fw-note" x="510" y="14">What you learn later feeds the next round of ideas</text>
+<rect class="fw-chip" x="60" y="66" width="180" height="54" rx="12"></rect>
+<text class="fw-chip-n" x="78" y="99">1</text><text class="fw-chip-l" x="100" y="99">Find ideas</text>
+<line class="fw-post" x1="150.0" x2="150.0" y1="120" y2="172"></line>
+<path class="fw-arrow" d="M264 85 l10 8 l-10 8"></path>
+<rect class="fw-chip" x="300" y="66" width="180" height="54" rx="12"></rect>
+<text class="fw-chip-n" x="318" y="99">2</text><text class="fw-chip-l" x="340" y="99">Choose</text>
+<line class="fw-post" x1="390.0" x2="390.0" y1="120" y2="172"></line>
+<path class="fw-arrow" d="M504 85 l10 8 l-10 8"></path>
+<rect class="fw-chip" x="540" y="66" width="180" height="54" rx="12"></rect>
+<text class="fw-chip-n" x="558" y="99">3</text><text class="fw-chip-l" x="580" y="99">Develop</text>
+<line class="fw-post" x1="630.0" x2="630.0" y1="120" y2="172"></line>
+<path class="fw-arrow" d="M744 85 l10 8 l-10 8"></path>
+<rect class="fw-chip" x="780" y="66" width="180" height="54" rx="12"></rect>
+<text class="fw-chip-n" x="798" y="99">4</text><text class="fw-chip-l" x="820" y="99">Test in people</text>
+<line class="fw-post" x1="870.0" x2="870.0" y1="120" y2="172"></line>
+<rect class="fw-bar b0" x="60" y="172" width="900" height="40" rx="8"></rect>
+<text class="fw-bar-h" x="80" y="198">Connected data</text><text class="fw-bar-s" x="300" y="198">findable, accessible and reusable, with clear consent</text>
+<rect class="fw-bar b1" x="60" y="220" width="900" height="40" rx="8"></rect>
+<text class="fw-bar-h" x="80" y="246">Skills in every team</text><text class="fw-bar-s" x="300" y="246">data scientists embedded, and data literacy for all</text>
+<rect class="fw-bar b2" x="60" y="268" width="900" height="40" rx="8"></rect>
+<text class="fw-bar-h" x="80" y="294">One joined-up plan</text><text class="fw-bar-s" x="300" y="294">coordinated projects, and measures beyond cost</text>
+</svg>
+</div>
+<figcaption><span class="fig-title">Figure 2. Foundations under every stage.</span> The four stages follow Tidd and Bessant's well-known innovation funnel. What I've added sits underneath: the three foundations that decide whether new tools pay off at every stage, not just one.</figcaption>
+</figure>
+<div class="side-band">
+<section id="more-soon" class="level2">
+<h2 class="anchored" data-anchor-id="more-soon">More soon</h2>
+<p>I’m writing a short series on AI in translational medicine, covering foundation models and embeddings, predictive biology, language models in research, FAIR data, and building AI capability. These are personal views, not my employer’s.</p>
+</section>
+<p><a href="./contact.html" class="btn-quiet">Get in touch</a></p>
+</div>
+
+
+
+</main> <!-- /main -->
+<!-- Cookie / privacy banner: analytics load only after "Accept" -->
+<div id="cookie-banner" role="region" aria-label="Cookie consent">
+  <div class="cookie-text">
+    I use Google Analytics to understand how this site is used, only if you agree.
+    <a href="https://drianhenry.co.uk/privacy.html">Privacy policy</a>
+  </div>
+  <button id="decline-cookies" type="button">No thanks</button>
+  <button id="accept-cookies" type="button">Accept</button>
+</div>
+
+<script>
+(function() {
+  const GA_MEASUREMENT_ID = "G-280EVPL7ZC";
+
+  function loadGA() {
+    if (window.GA_LOADED) return;
+    window.GA_LOADED = true;
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+    s.onload = () => {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', GA_MEASUREMENT_ID, { anonymize_ip: true });
+    };
+    document.head.appendChild(s);
+  }
+
+  function setChoice(value) {
+    document.cookie = "cookies_accepted=" + value + "; path=/; max-age=" + (60*60*24*365) + "; SameSite=Lax";
+    banner.style.display = 'none';
+    document.dispatchEvent(new Event('cookie-choice'));
+  }
+
+  const banner = document.getElementById('cookie-banner');
+  const choice = document.cookie.split('; ').find(row => row.startsWith('cookies_accepted='));
+
+  if (choice) {
+    banner.style.display = 'none';
+    if (choice.split('=')[1] === 'true') loadGA();
+  } else {
+    banner.style.display = 'flex';
+    document.getElementById('accept-cookies').addEventListener('click', () => { setChoice('true'); loadGA(); });
+    document.getElementById('decline-cookies').addEventListener('click', () => setChoice('false'));
+  }
+})();
+</script>
+<footer class="site-footer">
+  <div class="footer-content">
+    <div>
+      <div class="footer-name">Dr Ian Henry</div>
+      <p>Data science and AI leadership, Cambridge, UK</p>
+      <p>© <span id="footer-year">2026</span> Dr Ian Henry</p>
+    </div>
+    <div>
+      <nav aria-label="Sites">
+        <a href="https://drianhenry.co.uk">Main site</a>
+        <a href="https://consulting.drianhenry.co.uk">Consulting</a>
+        <a href="https://coaching.drianhenry.co.uk">Coaching</a>
+        <a href="https://tutoring.drianhenry.co.uk">Tutoring</a>
+      </nav>
+      <div class="footer-links"><a href="./contact.html">Contact</a> <a href="https://www.linkedin.com/in/ian-henry-a0348515/">LinkedIn</a> <a href="https://drianhenry.co.uk/privacy.html">Privacy</a> <a href="https://drianhenry.co.uk/credits.html">Image credits</a></div>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+
+<!-- Cal element-click embed code begins -->
+<script type="text/javascript">
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+Cal("init", "general-enquiry", {origin:"https://app.cal.com"});
+
+  
+  // Important: Please add the following attributes to the element that should trigger the calendar to open upon clicking.
+  // `data-cal-link="drianhenry/general-enquiry"`
+  // data-cal-namespace="general-enquiry"
+  // `data-cal-config='{"layout":"month_view"}'`
+
+  Cal.ns["general-enquiry"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+  </script>
+  <!-- Cal element-click embed code ends -->
+<!-- Text wordmark in the navbar (replaces the old logo image) -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const title = document.querySelector('.navbar .navbar-title');
+    const label = "";
+    if (title && label) {
+      const s = document.createElement('span');
+      s.className = 'wordmark-sub';
+      s.textContent = label;
+      title.appendChild(s);
+    }
+  });
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/drianhenry\.co\.uk");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
