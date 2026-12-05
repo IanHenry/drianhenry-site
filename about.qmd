@@ -1,5 +1,5 @@
 ---
-title: "Profile – Dr Ian Henry"
+title: "Profile"
 description: "Career profile of Dr Ian Henry, PhD, MBA, CMgr FCMI: Senior Director, Data Science & AI in global pharma; founder of the Max Planck MPI-CBG Scientific Computing Facility."
 author: "Dr Ian Henry"
 keywords: ["Dr Ian Henry", "data science leader", "pharmaceutical R&D", "MPI-CBG", "computational biology", "translational medicine"]

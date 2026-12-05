@@ -1,5 +1,5 @@
 ---
-title: "Perspectives – Dr Ian Henry"
+title: "Perspectives"
 description: "What Dr Ian Henry has learned about data and AI in drug discovery: data before models, fixing the whole R&D funnel, AI that helps people judge, and data scientists inside project teams."
 author: "Dr Ian Henry"
 keywords: ["AI in drug discovery", "data strategy R&D", "FAIR data", "digital transformation pharma", "translational medicine"]

@@ -1,5 +1,5 @@
 ---
-title: "Dr Ian Henry – Data Science & AI Leader in Drug Development"
+title: "Data Science & AI Leader in Drug Development"
 page-layout: full
 description: "Dr Ian Henry, Senior Director of Data Science & AI, has built and led teams turning omics, clinical and real-world data into decisions on targets, biomarkers and trials in early drug development."
 author: "Dr Ian Henry"

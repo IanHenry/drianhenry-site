@@ -1,5 +1,5 @@
 ---
-title: "Image credits – Dr Ian Henry"
+title: "Image credits"
 ---
 
 ::: {.hero}

@@ -1,5 +1,5 @@
 ---
-title: "Publications – Dr Ian Henry"
+title: "Publications"
 description: "Research publications by Dr Ian Henry, including Nature, Cell, Hepatology and Kidney International."
 ---
 
