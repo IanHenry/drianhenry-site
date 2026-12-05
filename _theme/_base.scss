@@ -522,3 +522,41 @@ table { font-size: 0.97rem; }
 #cookie-banner .cookie-text { flex: 1 1 100%; }
 #cookie-banner button { padding: 0.4rem 0.9rem; font-size: 0.88rem; }
 @media (max-width: 600px) { #cookie-banner { left: 0; right: 0; bottom: 0; max-width: none; border-radius: 0; } #cookie-banner .cookie-text { flex: 1 1 100%; } }
+
+/* framework figure on Perspectives */
+.framework-fig .fw-chip { fill: #fff; stroke: var(--slate); stroke-width: 1.5; }
+.framework-fig .fw-chip-n { font: 700 15px var(--font); fill: var(--azure-deep); }
+.framework-fig .fw-chip-l { font: 600 16px var(--font); fill: var(--slate); }
+.framework-fig .fw-post { stroke: var(--azure); stroke-width: 2; stroke-dasharray: 2 4; stroke-linecap: round; }
+.framework-fig .fw-arrow { fill: none; stroke: var(--slate); stroke-width: 1.6; }
+.framework-fig .fw-loop { fill: none; stroke: var(--slate-soft); stroke-width: 1.5; stroke-dasharray: 5 5; }
+.framework-fig .fw-loop-head { fill: none; stroke: var(--slate-soft); stroke-width: 1.5; }
+.framework-fig .fw-note { font: 500 14px var(--font); fill: var(--slate-soft); text-anchor: middle; }
+.framework-fig .fw-bar.b0 { fill: var(--slate); }
+.framework-fig .fw-bar.b1 { fill: #24405a; }
+.framework-fig .fw-bar.b2 { fill: #0b6db3; }
+.framework-fig .fw-bar-h { font: 700 15px var(--font); fill: #ffffff; }
+.framework-fig .fw-bar-s { font: 500 14px var(--font); fill: #dbe7f0; }
+
+/* interactive flow figure */
+.flow-fig { margin: 0 0 5.5rem; padding-top: 1.5rem; border-top: 1px solid var(--grid); }
+.flow-top { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; margin-bottom: 0.5rem; }
+.flow-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.flow-controls button { font: 600 0.95rem var(--font); color: var(--slate); background: #fff; border: 1.5px solid var(--slate); border-radius: 999px; padding: 0.55rem 1.05rem; min-height: 44px; cursor: pointer; }
+.flow-controls button:hover { background: var(--paper-2); }
+.flow-controls button[aria-pressed="true"] { background: var(--slate); color: #fff; }
+.flow-stats { margin: 0; display: flex; align-items: baseline; gap: 0.6rem; color: var(--slate-soft); font-size: 0.98rem; max-width: 30rem; }
+.flow-num { font-size: 2.6rem; font-weight: 700; font-stretch: 80%; color: var(--slate); line-height: 1; font-variant-numeric: tabular-nums; min-width: 2.2ch; text-align: right; }
+.flow-fig svg { display: block; width: 100%; min-width: 620px; height: auto; }
+.flow-base { display: block; font-size: 0.88rem; color: var(--azure-deep); font-weight: 600; margin-top: 0.2rem; }
+.flow-fig .pipe { fill: var(--paper-2); stroke: var(--slate); stroke-width: 1.5; }
+.flow-fig .pipe-label { font: 600 16px var(--font); fill: var(--slate); text-anchor: middle; }
+.flow-fig .pipe-arrow { fill: none; stroke: var(--slate-soft); stroke-width: 1.6; }
+.flow-fig .over { font: 600 12px var(--font); fill: var(--slate-soft); }
+.flow-fig .d-wait { fill: var(--azure); }
+.flow-fig .d-move { fill: var(--slate); }
+.flow-fig .d-drop { fill: #a9b6c1; }
+.flow-fig .d-exit { fill: var(--azure); }
+.flow-fig figcaption { margin-top: 0.9rem; font-size: 0.95rem; color: var(--slate-soft); max-width: 80ch; }
+.flow-fig .fig-title { color: var(--slate); font-weight: 600; }
+.more-link { display: inline-block; margin-top: 2rem; font-weight: 600; }

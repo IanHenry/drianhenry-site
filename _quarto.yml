@@ -20,6 +20,8 @@ website:
         href: about.qmd
       - text: Publications
         href: publications.qmd
+      - text: Perspectives
+        href: perspectives.qmd
       - text: Contact
         href: contact.qmd
     right:

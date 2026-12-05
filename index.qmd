@@ -137,6 +137,8 @@ I've built two functions from the ground up and led scientists across countries.
 26 peer-reviewed papers, including *Nature* and *Cell*, cited more than 4,600 times. I'm also a co-inventor on licensed patents.
 :::
 :::
+
+[How I think about data and AI in R&D](perspectives.qmd){.card-link .more-link}
 :::
 
 ::: {.block}

@@ -1,0 +1,216 @@
+---
+title: "Perspectives – Dr Ian Henry"
+description: "What Dr Ian Henry has learned about data and AI in drug discovery: data before models, fixing the whole R&D funnel, AI that helps people judge, and data scientists inside project teams."
+author: "Dr Ian Henry"
+keywords: ["AI in drug discovery", "data strategy R&D", "FAIR data", "digital transformation pharma", "translational medicine"]
+canonical: "https://drianhenry.co.uk/perspectives"
+og-title: "Perspectives – Dr Ian Henry"
+og-description: "What twenty years across research computing and pharma R&D have taught me about data and AI."
+og-image: "images/headshot.jpg"
+twitter-card: "summary_large_image"
+---
+
+::: {.hero .hero-v2}
+[Perspectives]{.role}
+
+# What I've learned about data and AI in drug discovery
+
+[I've spent twenty years on both sides: running research computing for 400 scientists at a Max Planck institute, then leading data science in pharma R&D. My MBA asked why data and AI so often fail to make R&D faster. This is where I've landed. My views, nobody else's.]{.lede}
+:::
+
+```{=html}
+<figure class="flow-fig" id="flow">
+<div class="flow-top">
+<div class="flow-controls" role="group" aria-label="Choose a scenario">
+<button type="button" data-s="today" aria-pressed="true">As it is</button>
+<button type="button" data-s="ideas" aria-pressed="false">Speed up finding ideas</button>
+<button type="button" data-s="all" aria-pressed="false">Strengthen every stage</button>
+</div>
+<p class="flow-stats" aria-live="polite"><span class="flow-num" id="flow-num">0</span> <span><span id="flow-words">candidates reached testing in people after 0 months</span><span class="flow-base" id="flow-base"></span></span></p>
+</div>
+<div class="band-scroll">
+<svg viewBox="0 100 1000 280" role="img" aria-labelledby="flow-title">
+<title id="flow-title">An animated model of four R&amp;D stages. Ideas queue up in front of each stage; the piles show where work gets stuck.</title>
+<g id="flow-static"></g><g id="flow-dots"></g>
+</svg>
+</div>
+<p class="swipe-hint" aria-hidden="true">Swipe to see all four stages</p>
+<figcaption><span class="fig-title">Figure 1. Speeding up one step rarely speeds up the whole.</span> Each stage can only handle so much at once, and the piles show where ideas wait. Speed up idea finding on its own and the queue just moves to the next stage. Strengthen every stage and more reaches patients. An illustrative model, not real data.</figcaption>
+</figure>
+<script>
+(function () {
+  var root = document.getElementById('flow'); if (!root) return;
+  var NS = 'http://www.w3.org/2000/svg';
+  var stat = document.getElementById('flow-static'), dotsG = document.getElementById('flow-dots');
+  var numEl = document.getElementById('flow-num'), wordsEl = document.getElementById('flow-words');
+  var X0 = [40, 290, 540, 790], PW = 170, PY = 270, PH = 44, MID = PY + PH / 2;
+  var NAMES = ['Find ideas', 'Choose', 'Develop', 'Test in people'];
+  var COLS = 12, GAP = 14, ROWS = 10;
+  function el(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); (parent || stat).appendChild(e); return e; }
+  for (var i = 0; i < 4; i++) {
+    el('rect', { x: X0[i], y: PY, width: PW, height: PH, rx: 22, 'class': 'pipe' });
+    el('text', { x: X0[i] + PW / 2, y: PY + PH + 30, 'class': 'pipe-label' }).textContent = NAMES[i];
+    if (i < 3) el('path', { d: 'M' + (X0[i] + PW + 30) + ' ' + (MID - 8) + ' l10 8 l-10 8', 'class': 'pipe-arrow' });
+  }
+  var over = [0, 1, 2, 3].map(function (i) { var t = el('text', { x: X0[i] + 4, y: PY - 14 - ROWS * GAP, 'class': 'over' }); return t; });
+  var SC = {
+    today: { every: 6, st: [{ c: 2, T: 10 }, { c: 2, T: 12, pass: 0.6 }, { c: 1, T: 14 }, { c: 1, T: 20 }] },
+    ideas: { every: 2, st: [{ c: 6, T: 10 }, { c: 2, T: 12, pass: 0.6 }, { c: 1, T: 14 }, { c: 1, T: 20 }] },
+    all:   { every: 3, st: [{ c: 4, T: 10 }, { c: 4, T: 10, pass: 0.45 }, { c: 3, T: 12 }, { c: 3, T: 16 }] }
+  };
+  var s, q, svc, ghosts, done, tick, seed;
+  function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+  function reset(name) { s = SC[name]; q = [0, 0, 0, 0]; svc = [[], [], [], []]; ghosts = []; done = 0; tick = 0; seed = 42; }
+  function step() {
+    tick++;
+    if (tick % s.every === 0) q[0]++;
+    for (var i = 3; i >= 0; i--) {
+      var keep = [];
+      for (var j = 0; j < svc[i].length; j++) {
+        var it = svc[i][j];
+        if (tick - it.t0 >= s.st[i].T) {
+          var ok = !s.st[i].pass || rnd() < s.st[i].pass;
+          if (!ok) ghosts.push({ x: X0[i] + PW, y: MID, kind: 'drop', t0: tick });
+          else if (i === 3) { done++; ghosts.push({ x: X0[i] + PW, y: MID, kind: 'exit', t0: tick }); }
+          else q[i + 1]++;
+        } else keep.push(it);
+      }
+      svc[i] = keep;
+      while (svc[i].length < s.st[i].c && q[i] > 0) { q[i]--; svc[i].push({ t0: tick, lane: svc[i].length }); }
+    }
+    ghosts = ghosts.filter(function (g) { return tick - g.t0 < 10; });
+  }
+  var pool = [];
+  function dot(n) { while (pool.length <= n) { pool.push(el('circle', { r: 4.6 }, dotsG)); } return pool[n]; }
+  function draw(frac) {
+    var n = 0, i, k;
+    for (i = 0; i < 4; i++) {
+      var shown = Math.min(q[i], COLS * ROWS);
+      for (k = 0; k < shown; k++) {
+        var c = dot(n++), col = k % COLS, row = Math.floor(k / COLS);
+        c.setAttribute('cx', X0[i] + 12 + col * GAP); c.setAttribute('cy', PY - 14 - row * GAP);
+        c.setAttribute('class', 'd-wait'); c.style.opacity = 1;
+      }
+      over[i].textContent = q[i] > shown ? '+' + (q[i] - shown) + ' more waiting' : '';
+      var lanes = s.st[i].c;
+      for (k = 0; k < svc[i].length; k++) {
+        var it = svc[i][k], p = Math.min(1, (tick - it.t0 + frac) / s.st[i].T);
+        var c2 = dot(n++);
+        var ly = lanes > 1 ? MID - 10 + (it.lane % 3) * 10 : MID;
+        c2.setAttribute('cx', X0[i] + 16 + p * (PW - 32)); c2.setAttribute('cy', ly);
+        c2.setAttribute('class', 'd-move'); c2.style.opacity = 1;
+      }
+    }
+    for (k = 0; k < ghosts.length; k++) {
+      var g = ghosts[k], a = Math.min(1, (tick - g.t0 + frac) / 10), c3 = dot(n++);
+      if (g.kind === 'drop') { c3.setAttribute('cx', g.x - 20); c3.setAttribute('cy', g.y + 12 + a * 46); c3.setAttribute('class', 'd-drop'); }
+      else { c3.setAttribute('cx', g.x + a * 36); c3.setAttribute('cy', g.y); c3.setAttribute('class', 'd-exit'); }
+      c3.style.opacity = 1 - a;
+    }
+    for (k = n; k < pool.length; k++) pool[k].style.opacity = 0;
+    var months = Math.floor(tick / 10);
+    var nTxt = String(done);
+    if (numEl.textContent !== nTxt) numEl.textContent = nTxt;
+    var w = (done === 1 ? 'candidate' : 'candidates') + ' reached testing in people after ' + months + ' months';
+    if (wordsEl.textContent !== w) wordsEl.textContent = w;
+  }
+  reset('today'); while (tick < 480) step(); var BASE = done;
+  var baseEl = document.getElementById('flow-base'), current = 'today';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var running = false, last = 0, acc = 0, STEP = 60, LIMIT = 480;
+  function frame(t) {
+    if (!running) return;
+    if (!last) last = t; acc += t - last; last = t;
+    while (acc >= STEP) { acc -= STEP; if (tick < LIMIT) step(); }
+    draw(tick < LIMIT ? acc / STEP : 0);
+    requestAnimationFrame(frame);
+  }
+  function choose(name) {
+    reset(name); current = name;
+    baseEl.textContent = name === 'today' ? '' : 'As it is: ' + BASE + ' by month 48';
+    root.querySelectorAll('.flow-controls button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-s') === name ? 'true' : 'false'); });
+    if (reduce) { while (tick < LIMIT) step(); draw(0); }
+  }
+  root.querySelectorAll('.flow-controls button').forEach(function (b) { b.addEventListener('click', function () { choose(b.getAttribute('data-s')); }); });
+  choose('today');
+  if (reduce) return;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !running) { running = true; last = 0; requestAnimationFrame(frame); } else if (!e.isIntersecting) running = false; }); }, { threshold: 0.2 }).observe(root);
+  } else { running = true; requestAnimationFrame(frame); }
+})();
+</script>
+
+```
+
+::: {.block}
+## Six lessons
+
+::: {.cap-grid}
+::: {.cap}
+### Data before models
+A model can only find what's in the data you give it. It's tempting to aim AI at the disease areas where data is thinnest, because that's where the need feels greatest. Making data findable and reusable, with consent that patients and scientists both understand, isn't exciting work. Everything else depends on it.
+:::
+::: {.cap}
+### Fix the whole funnel
+Speed up one step and the queue moves to the next. Faster molecule design means more molecules waiting to be made. More targets means more targets waiting to be validated. Figure 1 shows the effect.
+:::
+::: {.cap}
+### AI helps people judge
+There's no formula for a good target or a good biomarker: too many criteria, none with a fixed weight. What works is the machine surfacing patterns and an experienced scientist deciding what's worth chasing. I like both roles written down, so nobody mistakes a ranking for a decision.
+:::
+::: {.cap}
+### Put data scientists in the team
+A central data group can end up building answers and then looking for questions. Put data scientists in the project team, at the table when decisions get made, and the work changes. At Max Planck, the projects that went best had a computational person in the first meeting.
+:::
+::: {.cap}
+### Check what you already have
+Before you build, buy or partner, find out what expertise and data already exist inside the organisation. In any large organisation it's easy to miss what a team two floors up already does.
+:::
+::: {.cap}
+### Measure what you want more of
+If a programme is judged on cost alone, anything new that adds complexity gets cut, however promising. Patient experience and what the team learned deserve a line on the scorecard too.
+:::
+:::
+:::
+
+```{=html}
+<figure class="research-band framework-fig">
+<div class="band-scroll">
+<svg viewBox="0 0 1000 330" role="img" aria-labelledby="fw2-title"><title id="fw2-title">Four R&amp;D stages, from finding ideas to testing in people, all resting on three foundations: connected data, skills in every team, and one joined-up plan. An arrow shows learning from later stages feeding the next round of ideas.</title>
+<path class="fw-loop" d="M870 64 C860 24, 160 24, 150 58"></path><path class="fw-loop-head" d="M141 48 L150 62 L160 49"></path>
+<text class="fw-note" x="510" y="14">What you learn later feeds the next round of ideas</text>
+<rect class="fw-chip" x="60" y="66" width="180" height="54" rx="12"></rect>
+<text class="fw-chip-n" x="78" y="99">1</text><text class="fw-chip-l" x="100" y="99">Find ideas</text>
+<line class="fw-post" x1="150.0" x2="150.0" y1="120" y2="172"></line>
+<path class="fw-arrow" d="M264 85 l10 8 l-10 8"></path>
+<rect class="fw-chip" x="300" y="66" width="180" height="54" rx="12"></rect>
+<text class="fw-chip-n" x="318" y="99">2</text><text class="fw-chip-l" x="340" y="99">Choose</text>
+<line class="fw-post" x1="390.0" x2="390.0" y1="120" y2="172"></line>
+<path class="fw-arrow" d="M504 85 l10 8 l-10 8"></path>
+<rect class="fw-chip" x="540" y="66" width="180" height="54" rx="12"></rect>
+<text class="fw-chip-n" x="558" y="99">3</text><text class="fw-chip-l" x="580" y="99">Develop</text>
+<line class="fw-post" x1="630.0" x2="630.0" y1="120" y2="172"></line>
+<path class="fw-arrow" d="M744 85 l10 8 l-10 8"></path>
+<rect class="fw-chip" x="780" y="66" width="180" height="54" rx="12"></rect>
+<text class="fw-chip-n" x="798" y="99">4</text><text class="fw-chip-l" x="820" y="99">Test in people</text>
+<line class="fw-post" x1="870.0" x2="870.0" y1="120" y2="172"></line>
+<rect class="fw-bar b0" x="60" y="172" width="900" height="40" rx="8"></rect>
+<text class="fw-bar-h" x="80" y="198">Connected data</text><text class="fw-bar-s" x="300" y="198">findable, accessible and reusable, with clear consent</text>
+<rect class="fw-bar b1" x="60" y="220" width="900" height="40" rx="8"></rect>
+<text class="fw-bar-h" x="80" y="246">Skills in every team</text><text class="fw-bar-s" x="300" y="246">data scientists embedded, and data literacy for all</text>
+<rect class="fw-bar b2" x="60" y="268" width="900" height="40" rx="8"></rect>
+<text class="fw-bar-h" x="80" y="294">One joined-up plan</text><text class="fw-bar-s" x="300" y="294">coordinated projects, and measures beyond cost</text>
+</svg>
+</div>
+<figcaption><span class="fig-title">Figure 2. Foundations under every stage.</span> The four stages follow Tidd and Bessant's well-known innovation funnel. What I've added sits underneath: the three foundations that decide whether new tools pay off at every stage, not just one.</figcaption>
+</figure>
+```
+
+::: {.side-band}
+::: {}
+## More soon
+
+I'm writing a short series on AI in translational medicine, covering foundation models and embeddings, predictive biology, language models in research, FAIR data, and building AI capability. These are personal views, not my employer's.
+:::
+[Get in touch](contact.qmd){.btn-quiet}
+:::
