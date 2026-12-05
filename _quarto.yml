@@ -5,13 +5,17 @@ project:
     - images
 
 website:
-  title: ""
+  title: "Dr Ian Henry"
   site-url: "https://drianhenry.co.uk"
+  search: false
   favicon: images/favicon.ico
   navbar:
+    background: light
+    logo: images/mark.png
+    logo-alt: "Dr Ian Henry logo"
     left:
       - text: Home
-        href: index.qmd 
+        href: index.qmd
       - text: Profile
         href: about.qmd
       - text: Publications
@@ -19,12 +23,14 @@ website:
       - text: Contact
         href: contact.qmd
     right:
-      - text: Tutoring
-        href: https://tutoring.drianhenry.co.uk
-      - text: Coaching
-        href: https://coaching.drianhenry.co.uk
-      - text: Consulting
-        href: https://consulting.drianhenry.co.uk
+      - text: Work with me
+        menu:
+          - text: Consulting
+            href: https://consulting.drianhenry.co.uk
+          - text: Coaching
+            href: https://coaching.drianhenry.co.uk
+          - text: Tutoring
+            href: https://tutoring.drianhenry.co.uk
 
 format:
   html:

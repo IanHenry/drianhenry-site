@@ -1,21 +1,20 @@
-<!-- Cookie / Privacy Banner -->
-<div id="cookie-banner" style="position: fixed; bottom: 0; left:0; width:100%; background:#222; color:#fff; padding:1rem; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; z-index:9999;">
-  <div style="flex:1; min-width:250px;">
-    We use Google Analytics to collect anonymous data on site usage. 
-    <a href="https://drianhenry.co.uk/privacy.html" style="color:#1ecbe1; text-decoration:underline;">Learn more</a>.
+<!-- Cookie / privacy banner: analytics load only after "Accept" -->
+<div id="cookie-banner" role="region" aria-label="Cookie consent">
+  <div class="cookie-text">
+    I use Google Analytics to understand how this site is used, only if you agree.
+    <a href="https://drianhenry.co.uk/privacy.html">Privacy policy</a>
   </div>
-  <button id="accept-cookies" style="background:#1ecbe1; color:#000; border:none; padding:0.5rem 1rem; cursor:pointer; margin-left:1rem;">Accept</button>
+  <button id="decline-cookies" type="button">No thanks</button>
+  <button id="accept-cookies" type="button">Accept</button>
 </div>
 
 <script>
 (function() {
-  const GA_MEASUREMENT_ID = "G-280EVPL7ZC"; // Change per domain if needed
+  const GA_MEASUREMENT_ID = "G-280EVPL7ZC";
 
-  // Load GA4 *only* after consent
   function loadGA() {
     if (window.GA_LOADED) return;
     window.GA_LOADED = true;
-
     const s = document.createElement('script');
     s.async = true;
     s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
@@ -29,20 +28,22 @@
     document.head.appendChild(s);
   }
 
-  const banner = document.getElementById('cookie-banner');
-  const hasConsent = document.cookie.split('; ').find(row => row.startsWith('cookies_accepted='));
-
-  if (hasConsent && hasConsent.split('=')[1] === 'true') {
+  function setChoice(value) {
+    document.cookie = "cookies_accepted=" + value + "; path=/; max-age=" + (60*60*24*365) + "; SameSite=Lax";
     banner.style.display = 'none';
-    loadGA(); // already accepted previously
+    document.dispatchEvent(new Event('cookie-choice'));
+  }
+
+  const banner = document.getElementById('cookie-banner');
+  const choice = document.cookie.split('; ').find(row => row.startsWith('cookies_accepted='));
+
+  if (choice) {
+    banner.style.display = 'none';
+    if (choice.split('=')[1] === 'true') loadGA();
   } else {
     banner.style.display = 'flex';
-    document.getElementById('accept-cookies').addEventListener('click', () => {
-      document.cookie = "cookies_accepted=true; path=/; max-age=" + (60*60*24*365);
-      banner.style.display = 'none';
-      loadGA();
-    });
+    document.getElementById('accept-cookies').addEventListener('click', () => { setChoice('true'); loadGA(); });
+    document.getElementById('decline-cookies').addEventListener('click', () => setChoice('false'));
   }
 })();
 </script>
-

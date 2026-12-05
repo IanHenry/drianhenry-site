@@ -1,151 +1,215 @@
 ---
-title: "Dr Ian Henry – Data, Leadership & Science"
+title: "Dr Ian Henry – Data Science & AI Leader in Drug Development"
 page-layout: full
-description: "Dr Ian Henry – Data & Analytics Leader, Coach, Educator, and Consultant. Explore tutoring, coaching, and consulting services in science and data."
+description: "Dr Ian Henry, Senior Director of Data Science & AI, has built and led teams turning omics, clinical and real-world data into decisions on targets, biomarkers and trials in early drug development."
 author: "Dr Ian Henry"
 title-block-style: none
-keywords: ["data analytics", "tutoring", "coaching", "consulting", "computational biology", "leadership development", "digital transformation"]
+keywords: ["data science leader", "AI in drug development", "translational medicine", "biomarker discovery", "computational biology", "life sciences data strategy"]
 canonical: "https://drianhenry.co.uk/"
-og-title: "Dr Ian Henry – Data, Leadership & Science"
-og-description: "Explore personalised tutoring, professional coaching, and data consulting with Dr Ian Henry."
-og-image: "images/hero-main.jpg"
+og-title: "Dr Ian Henry – Data Science & AI Leader in Drug Development"
+og-description: "Data science and AI leadership for early drug development: multi-modal patient data turned into decisions on targets, biomarkers and trials."
+og-image: "images/headshot.jpg"
 twitter-card: "summary_large_image"
 ---
 
-# Dr Ian Henry, PhD, MBA, CMgr FCMI
+::: {.hero .hero-v2}
+[Senior Director, Data Science & AI, global pharma]{.role}
 
-**Data & Analytics Leader · Coach · Consultant · Educator**
+# Turning patient data into decisions that move medicines forward
 
-With over 15 years of experience in data science, leadership, and education, I help individuals and organisations turn data and insight into growth — from developing foundational skills to driving large-scale transformation.  
+[I've built and led the teams that turn multi-modal patient data (omics, clinical, imaging and real-world) into evidence that changes decisions on targets, biomarkers and trials, from target identification to Phase 2. I care about getting analysis into use, not just into slide decks.]{.lede}
 
-My work bridges **science, technology, and human development**, combining technical rigour with strategic and coaching expertise to enable meaningful, measurable impact.
+::: {.cta-row}
+[View profile](about.qmd){.btn-accent}
+[Get in touch](contact.qmd){.btn-quiet}
+:::
+:::
 
-<!-- Hero Section -->
-<div class="parallax light-overlay" style="background-image: url('images/hero-main.jpg'); --overlay-opacity: 0.4;">
-  <div class="overlay">
-   <h1>Data · Insight · Growth</h1>
-   <h3>Empowering people and organisations to learn, lead, and transform</h3>
-  </div>
+```{=html}
+<figure class="research-band" id="research-band">
+<div class="band-scroll">
+<svg viewBox="0 0 1000 330" role="img" aria-labelledby="fig1-title">
+<title id="fig1-title">Timeline of 26 peer-reviewed papers from 2007 to 2026, each drawn as a circle sized by its citations, across three career phases: PhD, the Max Planck Institute and global pharma. The two most cited are Cell papers from 2018 and 2020.</title>
+<rect class="band" x="40.0" y="18" width="89.0" height="262"></rect>
+<text class="band-label" x="50.0" y="40">PhD</text>
+<rect class="band alt" x="129.0" y="18" width="561.0" height="262"></rect>
+<text class="band-label" x="139.0" y="40">Max Planck Institute, Dresden</text>
+<rect class="band" x="690.0" y="18" width="285.0" height="262"></rect>
+<text class="band-label" x="700.0" y="40">Global pharma</text>
+<line class="axis" x1="40" x2="975" y1="280" y2="280"></line>
+<line class="axis" x1="129.0" x2="129.0" y1="280" y2="286"></line><text class="tick" x="129.0" y="304">2008</text>
+<line class="axis" x1="218.1" x2="218.1" y1="280" y2="286"></line><text class="tick" x="218.1" y="304">2010</text>
+<line class="axis" x1="307.1" x2="307.1" y1="280" y2="286"></line><text class="tick" x="307.1" y="304">2012</text>
+<line class="axis" x1="396.2" x2="396.2" y1="280" y2="286"></line><text class="tick" x="396.2" y="304">2014</text>
+<line class="axis" x1="485.2" x2="485.2" y1="280" y2="286"></line><text class="tick" x="485.2" y="304">2016</text>
+<line class="axis" x1="574.3" x2="574.3" y1="280" y2="286"></line><text class="tick" x="574.3" y="304">2018</text>
+<line class="axis" x1="663.3" x2="663.3" y1="280" y2="286"></line><text class="tick" x="663.3" y="304">2020</text>
+<line class="axis" x1="752.4" x2="752.4" y1="280" y2="286"></line><text class="tick" x="752.4" y="304">2022</text>
+<line class="axis" x1="841.4" x2="841.4" y1="280" y2="286"></line><text class="tick" x="841.4" y="304">2024</text>
+<line class="axis" x1="930.5" x2="930.5" y1="280" y2="286"></line><text class="tick" x="930.5" y="304">2026</text>
+<line class="mile" x1="863.7" x2="863.7" y1="250" y2="280"></line><text class="mile-label" x="863.7" y="244">MBA</text>
+<circle class="dot" style="--d:0.15s" cx="106.8" cy="170.0" r="9.2"><title>Mol Biol Evol 2007: 88 citations</title></circle>
+<circle class="dot" style="--d:0.33s" cx="240.4" cy="170.0" r="9.0"><title>NSMB 2010: 84 citations</title></circle>
+<circle class="dot" style="--d:0.39s" cx="284.9" cy="170.0" r="5.6"><title>AIBP 2011: 8 citations</title></circle>
+<circle class="dot" style="--d:0.45s" cx="329.4" cy="170.0" r="15.0"><title>PNAS 2012: 402 citations</title></circle>
+<circle class="dot" style="--d:0.45s" cx="329.4" cy="136.7" r="14.3"><title>Genome Biol 2012: 353 citations</title></circle>
+<circle class="dot" style="--d:0.51s" cx="373.9" cy="170.0" r="12.4"><title>Nature 2013: 232 citations</title></circle>
+<circle class="dot" style="--d:0.57s" cx="418.5" cy="170.0" r="9.9"><title>J Exp Med 2014: 114 citations</title></circle>
+<circle class="dot" style="--d:0.69s" cx="507.5" cy="170.0" r="11.3"><title>NAR 2016: 175 citations</title></circle>
+<circle class="dot" style="--d:0.75s" cx="552.0" cy="170.0" r="10.6"><title>EMBO J 2017: 145 citations</title></circle>
+<circle class="dot" style="--d:0.75s" cx="552.0" cy="147.4" r="8.0"><title>eLife 2017: 52 citations</title></circle>
+<circle class="dot" style="--d:0.75s" cx="552.0" cy="191.0" r="6.4"><title>PLoS Genet 2017: 19 citations</title></circle>
+<circle class="dot hi" style="--d:0.81s" cx="596.5" cy="170.0" r="24.2"><title>Cell 2018: 1,346 citations</title></circle>
+<circle class="dot" style="--d:0.81s" cx="596.5" cy="128.5" r="13.3"><title>Nature 2018: 286 citations</title></circle>
+<circle class="dot" style="--d:0.81s" cx="596.5" cy="206.0" r="7.8"><title>Stem Cell Rep 2018: 47 citations</title></circle>
+<circle class="dot" style="--d:0.87s" cx="641.1" cy="170.0" r="12.1"><title>NAR 2019: 215 citations</title></circle>
+<circle class="dot" style="--d:0.87s" cx="641.1" cy="144.5" r="9.4"><title>Nat Metab 2019: 96 citations</title></circle>
+<circle class="dot" style="--d:0.87s" cx="641.1" cy="193.3" r="7.2"><title>Anal Chem 2019: 34 citations</title></circle>
+<circle class="dot" style="--d:0.87s" cx="641.1" cy="126.0" r="5.1"><title>JoVE 2019: 4 citations</title></circle>
+<circle class="dot hi" style="--d:0.93s" cx="685.6" cy="170.0" r="18.7"><title>Cell 2020: 712 citations</title></circle>
+<circle class="dot" style="--d:0.93s" cx="685.6" cy="137.8" r="9.5"><title>PNAS 2020: 101 citations</title></circle>
+<circle class="dot" style="--d:0.93s" cx="685.6" cy="198.5" r="5.8"><title>Proteomics 2020: 11 citations</title></circle>
+<circle class="dot" style="--d:1.05s" cx="774.6" cy="170.0" r="7.3"><title>Hepatology 2022: 37 citations</title></circle>
+<circle class="dot" style="--d:1.17s" cx="863.7" cy="170.0" r="8.1"><title>Kidney Int 2024: 56 citations</title></circle>
+<circle class="dot" style="--d:1.23s" cx="908.2" cy="170.0" r="5.5"><title>Mucosal Immunol 2025: 7 citations</title></circle>
+<circle class="dot" style="--d:1.29s" cx="952.7" cy="170.0" r="4.5"><title>Cardiovasc Res 2026: 1 citations</title></circle>
+<circle class="dot" style="--d:1.29s" cx="952.7" cy="157.0" r="4.5"><title>Bull Math Biol 2026: 1 citations</title></circle>
+<path class="leader" d="M596.5 145.8 V101.2 H552.5"></path>
+<text class="anno" text-anchor="end" x="546.5" y="97.2">Cell 2018</text><text class="anno-sub" text-anchor="end" x="546.5" y="114.2">1,346 citations</text>
+<path class="leader" d="M685.6 151.3 V101.2 H729.6"></path>
+<text class="anno" x="735.6" y="97.2">Cell 2020</text><text class="anno-sub" x="735.6" y="114.2">712 citations</text>
+</svg>
 </div>
+<p class="swipe-hint" aria-hidden="true">Swipe to see earlier years</p>
+<figcaption><span class="fig-title">Figure 1. Twenty years of research.</span> Each circle is a peer-reviewed paper, sized by its citations (Google Scholar, December 2026). On every one, I did the computational biology or led the team that did. <a href="publications.qmd">All publications</a></figcaption>
+</figure>
+<script>
+(function () {
+  var fig = document.getElementById('research-band');
+  var sc = fig && fig.querySelector('.band-scroll');
+  if (sc && sc.scrollWidth > sc.clientWidth) sc.scrollLeft = sc.scrollWidth;
+  if (!fig || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  fig.classList.add('will-animate');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { fig.classList.add('in-view'); io.disconnect(); } });
+  }, { threshold: 0.35 });
+  io.observe(fig);
+})();
+</script>
+```
 
-# Explore My Work
+::: {.block .about-v2}
+::: {.about-intro}
+```{=html}
+<figure class="portrait plain"><img src="images/headshot.jpg" alt="Dr Ian Henry"></figure>
+```
+::: {}
+## What I bring
 
-<div class="card-grid">
+I'm Senior Director, Data Science & AI, for early cardiovascular, renal and metabolism research at a global pharmaceutical company, where I've set data science strategy for translational medicine. Before that, I spent thirteen years building research computing at the Max Planck Institute in Dresden.
+:::
+:::
 
-<div class="service-card card">
+::: {.cap-grid}
+::: {.cap}
+### Biomarkers and stratification
+I've found and validated biomarkers that decide which patients a study includes and how to group them.
+:::
+::: {.cap}
+### Multi-modal data
+I've integrated genomics, transcriptomics, clinical, imaging and real-world data for target and biomarker discovery.
+:::
+::: {.cap}
+### Tools people use
+I've built an LLM-assisted cohort explorer: statistics are computed in R, and the language model adds interpretation, not numbers.
+:::
+::: {.cap}
+### Data foundations
+I've led FAIR data work for early clinical research, so data is found and reused rather than re-requested.
+:::
+::: {.cap}
+### Building teams
+I've built two functions from the ground up and led scientists across countries.
+:::
+::: {.cap}
+### Research record
+26 peer-reviewed papers, including *Nature* and *Cell*, cited more than 4,600 times. I'm also a co-inventor on licensed patents.
+:::
+:::
+:::
 
-### Tutoring & Mentoring {{< iconify lucide:graduation-cap >}} {{< iconify lucide:flask-conical >}}
+::: {.block}
+## What colleagues say
 
-**For students and researchers**  
-Build scientific and analytical skills with tailored tutoring and academic mentoring — from A-Levels to postgraduate research.  
+::: {.quote-row}
+::: {.quote-v2}
+I, along with two of my colleagues, was promoted under his management… He leads without ego, creates psychologically safe spaces, and consistently stands by his team."
+<cite>Taner Arslan, PhD, translational and precision medicine leader, who reported to Ian</cite>
+:::
+::: {.quote-v2}
+Ian displays strong leadership and communication skills, and I believe he is an excellent and inspiring line manager… I would highly recommend him for any data science team looking for a leader."
+<cite>Robin Hartman, Associate Director, Bioinformatics, who reported to Ian</cite>
+:::
+::: {.quote-v2}
+The scope of his knowledge in Biology, Data Science and Tech is outstanding, and he can go from talking about Cores and data transfer rates to enzymes and phylogenetic trees in a split second."
+<cite>Antonio Domingues, genomics data scientist, who worked in Ian's team at the Max Planck Institute in Dresden</cite>
+:::
+:::
+:::
 
-- Strengthen understanding in biology, chemistry, physics, and data science  
-- Develop programming and analysis skills (Python, R, bioinformatics)  
-- Gain confidence in exams, research, and academic writing  
+::: {.side-band}
+::: {}
+## Outside the day job
 
-[Explore Tutoring →](https://tutoring.drianhenry.co.uk)
+I write about radio and signal processing: two technical articles in *RadCom*, talks at the RSGB Convention in 2026, browser-based signal tools and a packet radio node for Cambridge.
+:::
+[Visit g0lft.org](https://g0lft.org){.btn-quiet}
+:::
+::: {.block}
+## Work with me
 
-</div>
+[Alongside my role, I take on a small number of independent engagements.]{.section-intro}
 
-<div class="service-card card">
+::: {.card-grid}
+::: {.card .practice .consulting}
+[For organisations]{.card-meta}
 
-### Coaching & Leadership Development {{< iconify lucide:users >}} {{< iconify lucide:compass >}}
+### Consulting
 
-**For professionals and emerging leaders**  
-Unlock clarity, confidence, and impact through personalised coaching in career, leadership, and personal growth.  
+Data and AI strategy, FAIR data, research computing and talks for universities and research organisations.
 
-- Develop authentic leadership and decision-making skills  
-- Navigate career transitions and professional challenges  
-- Build resilience, focus, and performance in complex environments  
+[Visit the consulting site](https://consulting.drianhenry.co.uk){.card-link}
+:::
+::: {.card .practice .coaching}
+[For scientists and data leaders]{.card-meta}
 
-[Explore Coaching →](https://coaching.drianhenry.co.uk)
+### Coaching
 
-</div>
+One-to-one coaching for scientists and data professionals stepping into leadership or moving from academia to industry.
 
-<div class="service-card card">
+[Visit the coaching site](https://coaching.drianhenry.co.uk){.card-link}
+:::
+::: {.card .practice .tutoring}
+[For students and researchers]{.card-meta}
 
-### Consulting & Data Strategy {{< iconify lucide:database >}} {{< iconify lucide:bar-chart >}}
+### Tutoring
 
-**For organisations and teams**  
-Delivering actionable strategies for digital transformation, AI adoption, and scientific data management.  
+Biology, computational biology and data analysis, from A-Level to PhD.
 
-- Design and implement scalable data strategies and FAIR governance  
-- Integrate analytics and machine learning into R&D workflows  
-- Build capability, culture, and sustainability in data-driven teams  
+[Visit the tutoring site](https://tutoring.drianhenry.co.uk){.card-link}
+:::
+:::
+:::
 
-[Explore Consulting →](https://consulting.drianhenry.co.uk)
+::: {.block}
+## Get in touch
 
-</div>
+I'm happy to talk about leadership, advisory work, speaking or collaboration.
 
-</div>
-
----
-
-# About My Approach
-
-<div class="card-grid">
-
-<div class="service-card card">
-
-### Interdisciplinary Expertise {{< iconify lucide:globe >}} {{< iconify lucide:cpu >}}
-
-Experience across academia and industry — including roles at AstraZeneca, the Max Planck Institute, and the University of Edinburgh — combining scientific depth with leadership practice and business insight.
-
-</div>
-
-<div class="service-card card">
-
-### Integrated Perspective {{< iconify lucide:link >}} {{< iconify lucide:lightbulb >}}
-
-A unified approach that connects **learning**, **leadership**, and **strategy** — helping individuals and organisations grow from technical mastery to confident, values-driven impact.
-
-</div>
-
-<div class="service-card card">
-
-### Evidence-Based Practice {{< iconify lucide:check-circle >}} {{< iconify lucide:target >}}
-
-Grounded in data, psychology, and systems thinking — translating complexity into clarity, and insight into sustainable action.
-
-</div>
-
-</div>
-
----
-
-# Get in Touch
-
-<div class="card-grid">
-
-<div class="service-card card">
-
-### Connect {{< iconify lucide:mail >}}
-
-Whether you're a student, professional, or organisation, I’d be happy to discuss how I can support your goals.  
-
-📧 Email: [ian@drianhenry.co.uk](mailto:ian@drianhenry.co.uk)  
-🌐 Book online: [Contact Form →](contact.qmd)
-
-</div>
-
-<div class="service-card card">
-
-### Collaboration {{< iconify lucide:users >}}
-
-Open to partnerships in education, leadership development, and data strategy projects — bridging technical and human dimensions of change.
-
-</div>
-
-<div class="service-card card">
-
-### Follow {{< iconify lucide:globe >}}
-
-Stay updated on insights across science, leadership, and data transformation.  
-
-[LinkedIn →](https://www.linkedin.com/in/ian-henry-a0348515/)  
-[GitHub →](https://github.com/IanHenry/)
-
-</div>
-
-</div>
-
+::: {.cta-row}
+[Book a short call](contact.qmd){.btn-accent}
+[Email ian@drianhenry.co.uk](mailto:ian@drianhenry.co.uk){.btn-quiet}
+[LinkedIn](https://www.linkedin.com/in/ian-henry-a0348515/){.btn-quiet}
+:::
+:::

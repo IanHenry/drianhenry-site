@@ -1,105 +1,115 @@
 ---
-title: "About Dr Ian Henry – Data & Analytics Leader"
-description: "Learn about Dr Ian Henry, PhD, MBA: computational biologist, data science leader, tutor, coach, and consultant."
+title: "Profile – Dr Ian Henry"
+description: "Career profile of Dr Ian Henry, PhD, MBA, CMgr FCMI: Senior Director, Data Science & AI in global pharma; founder of the Max Planck MPI-CBG Scientific Computing Facility."
 author: "Dr Ian Henry"
-keywords: ["about Dr Ian Henry", "data science leader", "computational biologist", "mentor", "coach", "consultant"]
+keywords: ["Dr Ian Henry", "data science leader", "pharmaceutical R&D", "MPI-CBG", "computational biology", "translational medicine"]
 canonical: "https://drianhenry.co.uk/about"
-og-title: "About Dr Ian Henry – Data & Analytics Leader"
-og-description: "Discover the background, philosophy, and experience of Dr Ian Henry, bridging science, leadership, and data-driven impact."
-og-image: "images/hero-about.jpg"
+og-title: "Profile – Dr Ian Henry"
+og-description: "Data science and AI leader in early drug development: career, credentials and selected outcomes."
+og-image: "images/headshot.jpg"
 twitter-card: "summary_large_image"
 ---
 
-# About Dr Ian Henry, PhD, MBA, CMgr FCMI
+::: {.hero}
+::: {.hero-grid}
+::: {}
 
-<div class="parallax light-overlay" style="background-image: url('images/hero-about.jpg'); --overlay-opacity: 0.35;">
-  <div class="overlay">
-   <h1>Connecting Data, Science & Leadership</h1>
-   <h3>Integrating analytical insight with human development</h3>
-  </div>
-</div>
+# Dr Ian Henry, PhD, MBA, CMgr FCMI
 
-## Overview
+[Computational biologist turned data science leader. Twenty years of turning biological and clinical data into decisions, first in academic research, now in pharmaceutical R&D.]{.lede}
+:::
 
-I’m a computational biologist, data science leader, and educator passionate about how data and people transform ideas into impact.  
-With over 15 years of experience spanning **academia, biotech, and corporate R&D**, I’ve worked at the intersection of **science, analytics, and leadership** — guiding individuals, teams, and organisations to grow through evidence, clarity, and collaboration.
+```{=html}
+<figure class="portrait"><img src="images/headshot.jpg" alt="Dr Ian Henry"></figure>
+```
+:::
+:::
 
-I am a Senior Director responsible for the effective use of innovative data science in **Translational Medicine and Clinical Development at AstraZeneca**, applying data-driven insights to accelerate discovery and development in healthcare.  
+::: {.block .split}
+::: {}
+## In brief
+:::
+::: {}
+I'm Senior Director, Data Science & AI, for early cardiovascular, renal and metabolism research at a global pharmaceutical company. There I've led data science across the portfolio, from target identification through to Phase 2. Before that, I spent thirteen years at the Max Planck Institute of Molecular Cell Biology and Genetics in Dresden. There I built the Scientific Computing Facility from nothing into a team of 12 supporting more than 400 scientists.
 
-Alongside this, I mentor and coach scientists, professionals, and leaders through my independent tutoring, coaching, and consulting practice.
+I'm most useful where science, data and organisations meet. I can work out what the biology needs, design the analysis, build the team and tools to deliver it, and make the case to leadership.
+:::
+:::
 
----
+::: {.block}
+## Career
 
-## Experience Snapshot
+::: {.timeline}
+::: {.timeline-item}
+### Senior Director, Data Science & AI
+[Early cardiovascular, renal and metabolism research, global pharmaceutical company. Cambridge, UK, 2020 to present.]{.timeline-when}
 
-<div class="card-grid">
+- I've set data science strategy for Translational Medicine in early cardiovascular, renal and metabolism research, from target ID to Phase 2.
+- I built and led a global data science team of 10.
+- I've led biomarker and patient-stratification work from discovery through to independent validation, informing clinical study design.
+- I led data science for a strategic collaboration with an AI drug-discovery company on target identification.
+- I built an LLM-assisted cohort explorer. Statistics are computed in R, and the language model adds interpretation only, through an audited AI gateway.
+- I've driven the "FAIR Data for Early Clinical Research" initiative.
+:::
 
-<div class="service-card card">
+::: {.timeline-item}
+### Head of Scientific Computing
+[Max Planck Institute of Molecular Cell Biology and Genetics (MPI-CBG), via Scionics. Dresden, Germany, 2007 to 2020.]{.timeline-when}
 
-### Academic & Scientific Foundations {{< iconify lucide:flask-conical >}}
+- I founded the Scientific Computing Facility and grew it to a team of 12 serving 400+ scientists.
+- I provided HPC, data analysis and bioinformatics support to the institute's research groups.
+- I co-authored papers in journals including *Nature*, *Cell*, *Nature Metabolism* and *Hepatology*, doing the computational biology myself or leading the team that did.
+- I'm a co-inventor on patents licensed to a pharmaceutical start-up.
+- I taught on international PhD programmes and trained researchers through Software and Data Carpentry.
+:::
 
-- PhD in Genomics / Computational Biology – University of Nottingham  
-- BSc in Molecular Biology – University of Edinburgh  
-- Research at the Max Planck Institute for Molecular Cell Biology & Genetics  
-- Published 20+ scientific papers in leading journals  
+::: {.timeline-item}
+### PhD, Genomics and Computational Biology
+[University of Nottingham, 2003 to 2007.]{.timeline-when}
 
-</div>
+Bacterial genomics and evolution.
+:::
+:::
+:::
 
-<div class="service-card card">
+::: {.block}
+## Qualifications
 
-### Leadership & Transformation {{< iconify lucide:users >}}
+::: {.card-grid}
+::: {.card}
+### Science
+- PhD, Genomics / Computational Biology, University of Nottingham
+- BSc, Molecular Biology, University of Edinburgh
+:::
+::: {.card}
+### Leadership
+- MBA with Distinction, Hult International Business School. My research focused on improving pharma R&D efficiency with data and digital technology.
+- Chartered Manager and Fellow of the CMI (Senior Leaders Master's, Distinction)
+:::
+::: {.card}
+### Technical
+- Python, R/Bioconductor, machine learning
+- HPC, AWS, Google Cloud
+- Shiny and interactive data tools, Git, agile delivery
+:::
+:::
+:::
 
-- MBA (Distinction) – Hult International Business School  
-- CMgr FCMI – Chartered Management Institute (Senior Leaders Master's, Distinction)  
-- Led global analytics initiatives at AstraZeneca and European research institutions  
-- Experienced in cross-functional project leadership and digital transformation  
+::: {.block}
+## Writing and speaking
 
-</div>
+- *Seeing signals: I and Q from first principles*, RadCom, September 2026
+- *Understanding FT8 through DNA-sequencing parallels*, RadCom, May 2026
+- Two talks at the RSGB Convention, October 2026
+- Scientific publications: [selected papers and full list](publications.qmd), or [Google Scholar](https://scholar.google.com/citations?user=6sPzj5MAAAAJ)
+:::
 
-<div class="service-card card">
+::: {.block}
+## Get in touch
 
-### Mentoring, Coaching & Consulting {{< iconify lucide:lightbulb >}}
-
-- Tutoring and mentoring students from A-Level to postdoctoral level  
-- Career and leadership coaching for scientists and professionals  
-- Strategic consulting in data science, AI, and digital transformation  
-- Proven record in combining technical and human development  
-
-</div>
-
-</div>
-
----
-
-## Philosophy
-
-My work is guided by three principles:
-
-1. **Clarity through Data** — turning complexity into insight and insight into impact.  
-2. **Growth through Learning** — empowering individuals to understand, adapt, and lead.  
-3. **Connection through Collaboration** — bridging disciplines, cultures, and perspectives to drive change.
-
-Whether teaching, coaching, or consulting, I aim to bring structure, empathy, and evidence-based thinking to every interaction.
-
----
-
-## Connect
-
-Interested in collaborating or learning more about my work?
-
-📧 Email: [ian@drianhenry.co.uk](mailto:ian@drianhenry.co.uk)  
-💼 [LinkedIn →](https://www.linkedin.com/in/ian-henry-a0348515/)  
-🌐 [Explore My Work →](index.qmd)
-
----
-
-<div class="service-card card" style="text-align:center; margin-top:2rem;">
-  <h3>Explore the Portfolio {{< iconify lucide:link >}}</h3>
-  <p>Discover how tutoring, coaching, and consulting connect across science, leadership, and data.</p>
-  <p>
-    <a href="https://tutoring.drianhenry.co.uk">Tutoring →</a> · 
-    <a href="https://coaching.drianhenry.co.uk">Coaching →</a> · 
-    <a href="https://consulting.drianhenry.co.uk">Consulting →</a>
-  </p>
-</div>
-
+::: {.cta-row}
+[Book a short call](contact.qmd){.btn-accent}
+[Email](mailto:ian@drianhenry.co.uk){.btn-quiet}
+[LinkedIn](https://www.linkedin.com/in/ian-henry-a0348515/){.btn-quiet}
+:::
+:::

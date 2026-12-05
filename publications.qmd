@@ -1,59 +1,187 @@
 ---
-title: Publications
-description: "Research publications by Dr Ian Henry in data, science, and leadership."
+title: "Publications – Dr Ian Henry"
+description: "Research publications by Dr Ian Henry, including Nature, Cell, Hepatology and Kidney International."
 ---
 
+::: {.hero}
 # Publications
 
-Over the course of my career, I have contributed to research spanning molecular biology, immunology, regenerative biology, and computational analysis of large-scale biological data. My publications have advanced understanding in areas such as immune system training, organ-specific molecular pathology, stem cell biology, and the evolution of cellular mechanisms. They include high-impact papers in journals such as *Cell*, *Nature*, *Hepatology*, and *Kidney International*, reflecting both foundational discoveries and translational insights.  
+[26 peer-reviewed papers, cited more than 4,600 times, spanning genomics, immunology, regeneration and cardiometabolic disease, from my PhD to translational medicine. On every one, I did the computational biology myself or led the team that did. Selected papers first, then the full list. My [Google Scholar profile](https://scholar.google.com/citations?user=6sPzj5MAAAAJ) is always current.]{.lede}
+:::
 
-## 2024
-- Reznichenko A, Nair V, Eddy S, Tomilo M, Slidel T, Ju W, <strong>Henry I</strong>, Badal S, Wesley JD, Liles J, Moosmang S, Williams JM, Quinn CM, Bitzer M, Karihaloo A, Breyer MD, Duffin KL, Patel UD, Magnone MC, Bhat R, Kretzler M. *Unbiased kidney-centric molecular categorization of chronic kidney disease towards precision medicine.* Kidney International, 2024; S0085-2538(24)00068-1. DOI: 10.1016/j.kint.2024.01.012
+::: {.block}
+## Research at a glance
 
-## 2022
+```{=html}
+<figure class="research-fig">
+<p class="scroll-hint">Swipe sideways to see the whole figure.</p>
+<div class="fig-scroll">
+<svg viewBox="0 0 1000 592" role="img" aria-labelledby="fig2-title">
+<title id="fig2-title">Papers by research area and year, 2007 to 2026. Circle area shows citations. The largest is a 2018 Cell paper in immunology with over 1,300 citations.</title>
+<rect class="band-phd" x="250.0" y="16" width="67.3" height="530"/>
+<text class="band-label" x="258.0" y="34">PhD</text>
+<rect class="band-mpi" x="317.3" y="16" width="436.7" height="530"/>
+<text class="band-label" x="325.3" y="34">Max Planck (MPI-CBG)</text>
+<rect class="band-pharma" x="754.0" y="16" width="221.0" height="530"/>
+<text class="band-label" x="762.0" y="34">Global pharma</text>
+<line class="row-line" x1="250" x2="975" y1="71.0" y2="71.0"/>
+<text class="area-label" x="234" y="76.0">Genomes & databases <tspan class="area-n">4</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="121.0" y2="121.0"/>
+<text class="area-label" x="234" y="126.0">RNA biology <tspan class="area-n">2</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="171.0" y2="171.0"/>
+<text class="area-label" x="234" y="176.0">Regeneration <tspan class="area-n">1</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="221.0" y2="221.0"/>
+<text class="area-label" x="234" y="226.0">Brain development <tspan class="area-n">2</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="271.0" y2="271.0"/>
+<text class="area-label" x="234" y="276.0">Immunology & blood <tspan class="area-n">4</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="321.0" y2="321.0"/>
+<text class="area-label" x="234" y="326.0">Tissue development <tspan class="area-n">3</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="371.0" y2="371.0"/>
+<text class="area-label" x="234" y="376.0">Proteins & lipids <tspan class="area-n">4</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="421.0" y2="421.0"/>
+<text class="area-label" x="234" y="426.0">Liver & bone metabolism <tspan class="area-n">2</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="471.0" y2="471.0"/>
+<text class="area-label" x="234" y="476.0">Clinical & translational <tspan class="area-n">3</tspan></text>
+<line class="row-line" x1="250" x2="975" y1="521.0" y2="521.0"/>
+<text class="area-label" x="234" y="526.0">Data science methods <tspan class="area-n">1</tspan></text>
+<line class="axis" x1="250" x2="975" y1="546" y2="546"/>
+<line class="axis" x1="319.0" x2="319.0" y1="546" y2="552"/><text class="tick-label" x="319.0" y="570">2008</text>
+<line class="axis" x1="388.1" x2="388.1" y1="546" y2="552"/><text class="tick-label" x="388.1" y="570">2010</text>
+<line class="axis" x1="457.1" x2="457.1" y1="546" y2="552"/><text class="tick-label" x="457.1" y="570">2012</text>
+<line class="axis" x1="526.2" x2="526.2" y1="546" y2="552"/><text class="tick-label" x="526.2" y="570">2014</text>
+<line class="axis" x1="595.2" x2="595.2" y1="546" y2="552"/><text class="tick-label" x="595.2" y="570">2016</text>
+<line class="axis" x1="664.3" x2="664.3" y1="546" y2="552"/><text class="tick-label" x="664.3" y="570">2018</text>
+<line class="axis" x1="733.3" x2="733.3" y1="546" y2="552"/><text class="tick-label" x="733.3" y="570">2020</text>
+<line class="axis" x1="802.4" x2="802.4" y1="546" y2="552"/><text class="tick-label" x="802.4" y="570">2022</text>
+<line class="axis" x1="871.4" x2="871.4" y1="546" y2="552"/><text class="tick-label" x="871.4" y="570">2024</text>
+<line class="axis" x1="940.5" x2="940.5" y1="546" y2="552"/><text class="tick-label" x="940.5" y="570">2026</text>
+<circle class="dot big" cx="681.5" cy="271.0" r="24.2"><title>Cell 2018: 1346 citations</title></circle>
+<circle class="dot big" cx="750.6" cy="271.0" r="18.7"><title>Cell 2020: 712 citations</title></circle>
+<circle class="dot big" cx="474.4" cy="221.0" r="15.0"><title>PNAS 2012: 402 citations</title></circle>
+<circle class="dot big" cx="474.4" cy="121.0" r="14.3"><title>Genome Biol 2012: 353 citations</title></circle>
+<circle class="dot" cx="681.5" cy="71.0" r="13.3"><title>Nature 2018: 286 citations</title></circle>
+<circle class="dot" cx="508.9" cy="171.0" r="12.4"><title>Nature 2013: 232 citations</title></circle>
+<circle class="dot" cx="716.1" cy="71.0" r="12.1"><title>NAR 2019: 215 citations</title></circle>
+<circle class="dot" cx="612.5" cy="71.0" r="11.3"><title>NAR 2016: 175 citations</title></circle>
+<circle class="dot" cx="647.0" cy="221.0" r="10.6"><title>EMBO J 2017: 145 citations</title></circle>
+<circle class="dot" cx="543.5" cy="271.0" r="9.9"><title>J Exp Med 2014: 114 citations</title></circle>
+<circle class="dot" cx="750.6" cy="371.0" r="9.5"><title>PNAS 2020: 101 citations</title></circle>
+<circle class="dot" cx="716.1" cy="421.0" r="9.4"><title>Nat Metab 2019: 96 citations</title></circle>
+<circle class="dot" cx="301.8" cy="71.0" r="9.2"><title>Mol Biol Evol 2007: 88 citations</title></circle>
+<circle class="dot" cx="405.4" cy="121.0" r="9.0"><title>NSMB 2010: 84 citations</title></circle>
+<circle class="dot" cx="888.7" cy="471.0" r="8.1"><title>Kidney Int 2024: 56 citations</title></circle>
+<circle class="dot" cx="647.0" cy="321.0" r="8.0"><title>eLife 2017: 52 citations</title></circle>
+<circle class="dot" cx="667.5" cy="271.0" r="7.8"><title>Stem Cell Rep 2018: 47 citations</title></circle>
+<circle class="dot" cx="819.6" cy="421.0" r="7.3"><title>Hepatology 2022: 37 citations</title></circle>
+<circle class="dot" cx="716.1" cy="371.0" r="7.2"><title>Anal Chem 2019: 34 citations</title></circle>
+<circle class="dot" cx="633.0" cy="321.0" r="6.4"><title>PLoS Genet 2017: 19 citations</title></circle>
+<circle class="dot" cx="736.6" cy="371.0" r="5.8"><title>Proteomics 2020: 11 citations</title></circle>
+<circle class="dot" cx="439.9" cy="371.0" r="5.6"><title>AIBP 2011: 8 citations</title></circle>
+<circle class="dot" cx="923.2" cy="471.0" r="5.5"><title>Mucosal Immunol 2025: 7 citations</title></circle>
+<circle class="dot" cx="716.1" cy="321.0" r="5.1"><title>JoVE 2019: 4 citations</title></circle>
+<circle class="dot" cx="957.7" cy="471.0" r="4.5"><title>Cardiovasc Res 2026: 1 citations</title></circle>
+<circle class="dot" cx="957.7" cy="521.0" r="4.5"><title>Bull Math Biol 2026: 1 citations</title></circle>
+<text class="anno" text-anchor="end" x="649.4" y="261.0">Cell 2018</text><text class="anno-sub" text-anchor="end" x="649.4" y="278.0">1,346 citations</text>
+<text class="anno" x="777.3" y="269.0">Cell 2020</text><text class="anno-sub" x="777.3" y="286.0">712 citations</text>
+</svg>
+</div>
+<figcaption><span class="fig-title">Figure 2. Research contributions by area, 2007 to 2026.</span> Each circle is a peer-reviewed paper; its area shows citations (Google Scholar, December 2026). Numbers after each area count its papers. On every paper, I did the computational biology or led the team that did.</figcaption>
+</figure>
+```
+:::
+
+::: {.block}
+## Selected papers
+
+```{=html}
+<div class="pub-mosaic">
+  <a class="pub-tile big slate" href="https://doi.org/10.1016/j.cell.2017.11.034"><span class="year">2018</span><span class="journal">Cell</span><span class="what">Modulation of myelopoiesis progenitors is an integral component of trained immunity</span><span class="note">Cited 1,300+ times</span></a>
+  <div class="pub-tile wide azure"><span class="year">2012</span><span class="journal">Genome Biology</span><span class="what">The RNA-binding landscapes of two SR proteins reveal unique functions and binding to diverse RNA classes</span><span class="note">Cited 350+ times</span></div>
+  <a class="pub-tile grid-bg" href="https://doi.org/10.1016/j.cell.2020.09.058"><span class="year">2020</span><span class="journal">Cell</span><span class="what">Innate immune training of granulopoiesis promotes anti-tumour activity</span><span class="note">Cited 700+ times</span></a>
+  <div class="pub-tile pale"><span class="year">2018</span><span class="journal">Nature</span><span class="what">The genome of <i>Schmidtea mediterranea</i> and the evolution of core cellular mechanisms</span></div>
+  <div class="pub-tile wide deep"><span class="year">2016, 2019</span><span class="journal">Nucleic Acids Research</span><span class="what">PlanMine: a mineable resource of planarian biology and biodiversity</span><span class="note">Co-corresponding author</span></div>
+  <div class="pub-tile grid-bg"><span class="year">2026</span><span class="journal">Cardiovascular Research</span><span class="what">Plasma proteomics stratifies phospholamban R14del carriers at risk of disease progression</span></div>
+  <div class="pub-tile slate"><span class="year">2013</span><span class="journal">Nature</span><span class="what">Reactivating head regrowth in a regeneration-deficient planarian</span></div>
+  <a class="pub-tile wide pale" href="https://doi.org/10.1016/j.kint.2024.01.012"><span class="year">2024</span><span class="journal">Kidney International</span><span class="what">Kidney-centric molecular categorisation of chronic kidney disease, towards precision medicine</span></a>
+  <a class="pub-tile azure" href="https://doi.org/10.1093/molbev/msl148"><span class="year">2007</span><span class="journal">Molecular Biology and Evolution</span><span class="what">Predicting gene expression level from codon usage bias</span><span class="note">First author, from my PhD</span></a>
+  <div class="pub-tile grid-bg"><span class="year">2026</span><span class="journal">Bulletin of Mathematical Biology</span><span class="what">Topological data analysis for feature selection in spatial omics</span></div>
+</div>
+```
+:::
+
+## Peer-reviewed papers
+
+26 papers, cited more than 4,600 times (Google Scholar, December 2026). The live record is on [Google Scholar](https://scholar.google.com/citations?user=6sPzj5MAAAAJ).
+
+### 2026
+- Deiman FE, Arslan T, de Brouwer R, <strong>Henry I</strong>, Löfgren L, Cavallin A, et al. *Plasma proteomics stratification identifies phospholamban R14del carriers at risk for disease progression.* Cardiovascular Research, 2026; 122(8):1104-1118.
+- Boyle J, Hamm G, Williams E, Hartman RJG, Söderberg M, <strong>Henry I</strong>, et al. *Topological data analysis for unsupervised feature selection in large-scale spatial omics data sets.* Bulletin of Mathematical Biology, 2026; 88(4):52.
+
+### 2025
+- Gopalakrishnan V, Kumar C, Robertsen I, Morehouse C, Sparklin B, et al. (including <strong>Henry I</strong>). *A multi-omics microbiome signature is associated with the benefits of gastric bypass surgery and is differentiated from diet-induced weight loss through 2 years of follow-up.* Mucosal Immunology, 2025.
+
+### 2024
+- Reznichenko A, Nair V, Eddy S, Tomilo M, Slidel T, Ju W, <strong>Henry I</strong>, Badal S, Wesley JD, Liles J, Moosmang S, Williams JM, Quinn CM, Bitzer M, Karihaloo A, Breyer MD, Duffin KL, Patel UD, Magnone MC, Bhat R, Kretzler M. *Unbiased kidney-centric molecular categorization of chronic kidney disease towards precision medicine.* Kidney International, 2024; 105(6):1263-1278. DOI: 10.1016/j.kint.2024.01.012
+
+### 2022
 - Subramanian P, Gargani S, Palladini A, Chatzimike M, Grzybek M, Peitzsch M, Papanastasiou AD, Pyrina I, Ntafis V, Gercken B, Lesche M, Petzold A, Sinha A, Nati M, Thangapandi VR, Kourtzelis I, Andreadou M, Witt A, Dahl A, Burkhardt R, Haase R, Domingues AM, <strong>Henry I</strong>, Zamboni N, Mirtschink P, Chung K-J, Hampe J, Coskun Ü, Kontoyiannis DL, Chavakis T. *The RNA binding protein human antigen R is a gatekeeper of liver homeostasis.* Hepatology, 2022; 75(4):881-897.
 
-## 2020
+### 2020
 - Raghuraman BK, Hebbar S, Kumar M, Moon HK, <strong>Henry I</strong>, Knust E, Shevchenko A. *Absolute Quantification of Proteins in the Eye of Drosophila melanogaster.* Proteomics, 2020; 20(23):1900049.  
-- Kalafati L, Kourtzelis I, Schulte-Schrepping J, Li X, Hatzioannou A, Grinenko T, Hagag E, Sinha A, Has C, Dietz S, Domingues AM, Nati M, Sormendi S, Neuwirth A, Chatzigeorgiou A, Ziogas A, Lesche M, Dahl A, <strong>Henry I</strong>, Subramanian P, Wielockx B, Murray P, Mirtschink P, Chung K-J, Schultze JL, Netea MG, Hajishengallis G, Verginis P, Mitroulis I, Chavakis T. *Innate immune training of granulopoiesis promotes anti-tumor activity.* Cell, 2020; 183(3):771-785. DOI: 10.1016/j.cell.2017.11.034  
+- Kalafati L, Kourtzelis I, Schulte-Schrepping J, Li X, Hatzioannou A, Grinenko T, Hagag E, Sinha A, Has C, Dietz S, Domingues AM, Nati M, Sormendi S, Neuwirth A, Chatzigeorgiou A, Ziogas A, Lesche M, Dahl A, <strong>Henry I</strong>, Subramanian P, Wielockx B, Murray P, Mirtschink P, Chung K-J, Schultze JL, Netea MG, Hajishengallis G, Verginis P, Mitroulis I, Chavakis T. *Innate immune training of granulopoiesis promotes anti-tumor activity.* Cell, 2020; 183(3):771-785. DOI: 10.1016/j.cell.2020.09.058  
 - Schuhmacher M, Grasskamp AT, Barahtjan P, Wagner N, Lombardot B, Schuhmacher JS, Sala P, Lohmann A, <strong>Henry I</strong>, Shevchenko A, Coskun Ü, Walter AM, Nadler A. *Live-cell lipid biochemistry reveals a role of diacylglycerol side-chain composition for cellular lipid dynamics and protein affinities.* Proc Natl Acad Sci U S A, 2020; 117(14):7729-7738.
 
-## 2019
+### 2019
 - Schuhmann K, Moon HK, Thomas H, Ackerman JM, Groessl M, Wagner N, Kellmann M, <strong>Henry I</strong>, Nadler A, Shevchenko A. *Quantitative Fragmentation Model for Bottom-up Shotgun Lipidomics.* Anal Chem, 2019; 91(18):12085-12093.  
 - Viktorinová I, Haase R, Pietzsch T, <strong>Henry I</strong>, Tomancak P. *Analysis of Actomyosin Dynamics at Local Cellular and Tissue Scales Using Time-lapse Movies of Cultured Drosophila Egg Chambers.* J Vis Exp, 2019; 148:e58587.  
 - Rauner M, Baschant U, Roetto A, Pellegrino RM, Rother S, Salbach-Hirsch J, Weidner H, Hintze V, Campbell G, Petzold A, Lemaitre R, <strong>Henry I</strong>, Bellido T, Theurl I, Altamura S, Colucci S, Muckenthaler MU, Schett G, Komla Ebri DSK, Bassett JHD, Williams GR, Platzbecker U, Hofbauer LC. *Transferrin receptor 2 controls bone mass and pathological bone formation via BMP and Wnt signalling.* Nature Metabolism, 2019; 1:111-124.  
 - Rozanski A, Moon HK, Brandl H, Martín-Durán JM, Grohme M, Hüttner K, Bartscherer K, <strong>Henry I</strong>*, Rink JC*. *PlanMine 3.0-improvements to a mineable resource of flatworm biology and biodiversity.* Nucleic Acids Res, 2019; 47(D1):812-820.
 
-## 2018
+### 2018
 - Pal Singh R, Grinenko T, Ramasz B, Franke K, Lesche M, Dahl A, Gassmann M, Chavakis T, <strong>Henry I</strong>, Wielockx B. *Hematopoietic stem cells but not multipotent progenitors drive erythropoiesis during chronic erythroid stress in EPO transgenic mice.* Stem Cell Reports, 2018; 10(6):1908-1919.  
 - Grohme MA, Schloissnig S, Rozanski A, Pippel M, Young GR, Winkler S, Brandl H, <strong>Henry I</strong>, Dahl A, Powell S, Hiller M, Myers E, Rink JC. *The genome of Schmidtea mediterranea and the evolution of core cellular mechanisms.* Nature, 2018; 554(7690):56-61.  
 - Mitroulis I, Ruppova K, Wang B, Chen L-S, Grzybek M, Grinenko T, Eugster A, Troullinaki M, Palladini A, Kourtzelis I, Chatzigeorgiou A, Schlitzer A, Beyer M, Joosten L, Isermann B, Lesche M, Petzold A, Simons K, <strong>Henry I</strong>, Dahl A, Schultze JL, Wielockx B, Zamboni N, Mirtschink P, Coskun U, Hajishengallis G, Netea MG, Chavakis T. *Modulation of Myelopoiesis Progenitors Is an Integral Component of Trained Immunity.* Cell, 2018; 172(1-2):147-161. DOI: 10.1016/j.cell.2017.11.034
 
-## 2017
-- Viktorinová I, <strong>Henry I</strong>, Tomancak P. *Epithelial rotation is preceded by planar symmetry breaking of actomyosin and protects epithelial tissue from cell deformations.* PLoS Genet, 2017; 13(11):e100710.  
+### 2017
+- Viktorinová I, <strong>Henry I</strong>, Tomancak P. *Epithelial rotation is preceded by planar symmetry breaking of actomyosin and protects epithelial tissue from cell deformations.* PLoS Genet, 2017; 13(11):e1007107.  
 - Tavares B, Jacinto R, Sampaio P, Pestana S, Pinto A, Vaz A, Roxo-Rosa M, Gardner R, Lopes T, Schilling B, <strong>Henry I</strong>, Saúde L, Lopes S. *Notch/Her12 signalling modulates motile/immotile cilia ratio downstream of Foxj1a in zebrafish left-right organizer.* eLife, 2017; 6:e25165.  
 - Albert M, Kalebic N, Florio M, Lakshmanaperumal N, Haffner C, Brandl H, <strong>Henry I</strong>, Huttner WB. *Epigenome profiling and editing of neocortical progenitor cells during development.* EMBO J., 2017; 36(17):2642-2658.
 
-## 2016
+### 2016
 - Brandl H, Moon H, Vila-Farré M, Liu SY, <strong>Henry I</strong>*, Rink JC*. *PlanMine – a mineable resource of planarian biology and biodiversity.* Nucleic Acids Res., 2016; 44(D1):D764-73.
 
-## 2014
-- Grinenko T, Arndt K, Portz M, Mende N, Günther M, Cosgun KN, Alexopoulou D, Lakshmanaperumal N, <strong>Henry I</strong>, Dahl A, Waskow C. *Clonal expansion capacity defines two consecutive developmental stages of long-term hematopoietic stem cells.* J Exp Med., 2014; 211:189-198.
+### 2014
+- Grinenko T, Arndt K, Portz M, Mende N, Günther M, Cosgun KN, Alexopoulou D, Lakshmanaperumal N, <strong>Henry I</strong>, Dahl A, Waskow C. *Clonal expansion capacity defines two consecutive developmental stages of long-term hematopoietic stem cells.* J Exp Med., 2014; 211(2):209-215.
 
-## 2013
+### 2013
 - Liu S-Y, Selck C, Friedrich B, Lutz R, Vila-Farré M, Dahl A, Brandl H, Lakshmanaperumal N, <strong>Henry I</strong>, Rink JC. *Reactivating head regrowth in a regeneration-deficient planarian species.* Nature, 2013; 500(7460):81-84.
 
-## 2012
+### 2012
 - Fietz SA, Lachmann R, Brandl H, Kircher M, Samusik N, Schröder R, Lakshmanaperumal N, <strong>Henry I</strong>, Vogt J, Riehn A, Distler W, Nitsch R, Enard W, Pääbo S, Huttner WB. *Transcriptomes of germinal zones of human and mouse fetal neocortex suggest a role of extracellular matrix in progenitor self-renewal.* Proc Natl Acad Sci U S A., 2012; 109(29):11836-11841.  
 - Ankö M-L, Muller-McNicoll M, Brandl H, Curk T, Gorup C, <strong>Henry I</strong>, Ule J, Neugebauer KM. *The RNA-binding landscapes of two SR proteins reveal unique functions and binding to diverse RNA classes.* Genome Biology, 2012; 13(3):R17.
 
-## 2011
+### 2011
 - Viktorinová I, Kučerová L, Böhmová M, <strong>Henry I</strong>, Jindra M, Doležal P, Žurovcová M, Žurovec M. *Characterization of two closely related α-amylase paralogs in the bark beetle, Ips typographus (L.).* Arch Insect Biochem Physiol., 2011; 77(4):179-198.
 
-## 2010
+### 2010
 - Ankö M-L, Morales L, <strong>Henry I</strong>, Beyer A, Neugebauer K. *Global analysis reveals SRp20 and SRp75 – specific mRNPs in cycling and neural cells.* Nat Struct Mol Biol., 2010; 17(8):962-970.  
 
-## 2007
-- Henry I, Sharp PM. *Predicting gene expression level from codon usage bias.* Mol Biol Evol., 2007; 24(1):10-12. DOI: 10.1093/molbev/msl148
+### 2007
+- <strong>Henry I</strong>, Sharp PM. *Predicting gene expression level from codon usage bias.* Mol Biol Evol., 2007; 24(1):10-12. DOI: 10.1093/molbev/msl148
 
 
+## Preprints
+
+- Ryaboshapkina M, Gunnarsson S, Whatling A, <strong>Henry I</strong>, Azzu V. *Beyond histology: self-organizing map-derived MASLD transcriptomic subtypes for patient stratification.* Research Square, 2026. DOI: 10.21203/rs.3.rs-10436396/v1
+- Boyle J, Hamm G, Williams E, Hartman RJG, Söderberg M, <strong>Henry I</strong>, et al. *PersiST: robust identification of spatially variable features in spatial omics datasets via topological data analysis.* arXiv:2505.04360, 2025.
+- Schuhmacher M, Grasskamp AT, Wagner N, Lombardot B, et al. (including <strong>Henry I</strong>). *Addressing lipid structural diversity in signalling: photochemical probes for live-cell lipid biochemistry.* bioRxiv 711291, 2019.
+- Viktorinová I, <strong>Henry I</strong>, Tomancak P. *Cadherin Fat2 directs cellular mechanics to promote epithelial rotation.* bioRxiv 117515, 2017.
+
+## Conference abstracts
+
+- Nihant B, Peisker F, Hartman R, Verdonschot JAJ, Adriaens ME, et al. (including <strong>Henry I</strong>). *Transcriptomic analysis reveals immune and metabolic signatures correlated with prognosis in DCM and NDLVC.* European Journal of Heart Failure, 2026; 28(Suppl 2).
+- Hage C, Arslan T, Ekström T, Davidsson P, Cavallin A, Maxvall I, et al. (including <strong>Henry I</strong>). *Proteomic clusters of patients with new onset heart failure; more inflammation and worse prognosis in cluster with preserved ejection fraction: the PREFERS study.* European Journal of Heart Failure, 2023; 25:130-131.
+
+## Thesis
+
+- <strong>Henry I</strong>. *Evolution of codon usage in bacteria.* PhD thesis, University of Nottingham, 2007.

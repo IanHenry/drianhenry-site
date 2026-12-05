@@ -1,41 +1,40 @@
 ---
-title: Privacy & Disclaimer
+title: "Privacy – Dr Ian Henry"
 ---
 
-# Privacy & Disclaimer
+::: {.hero}
+# Privacy
 
-## Privacy & Cookies
+[How this site and its consulting, coaching and tutoring sites handle your data.]{.lede}
+:::
 
-We use Google Analytics 4 (GA4) to collect anonymous site usage data.  
-This may involve cookies to track sessions, page views, and returning visitors.
+::: {.block}
+## Analytics and cookies
 
-- **Cookies used:** `_ga`, `_gid`
-- **Purpose:** Analyze site traffic and improve user experience  
-- **IP anonymization:** Enabled  
-- **Third-party access:** Data is processed by Google under their privacy policy: [https://policies.google.com/privacy](https://policies.google.com/privacy)
+I use Google Analytics 4 to see which pages are read, but only if you choose **Accept** in the cookie banner. If you choose **No thanks**, no analytics code is loaded.
 
-You may withdraw consent at any time by clearing your cookies.
+- **Cookies set if you accept:** `_ga` and `_gid` (Google Analytics)
+- **Cookie that records your choice:** `cookies_accepted`, kept for one year
+- **IP anonymisation:** enabled
+- **Processor:** Google, under [Google's privacy policy](https://policies.google.com/privacy)
 
-## Appointment Bookings (Cal.com)
+To change your choice, clear this site's cookies in your browser and the banner will appear again.
+:::
 
-This site uses **Cal.com** to manage scheduling and appointment bookings.
+::: {.block}
+## Booking a call
 
-When you book a session, Cal.com collects and processes the personal information you provide (such as your **name**, **email address**, and **chosen time slot**) to schedule the appointment.  
-Depending on your booking, Cal.com may also connect with calendar or video services (such as **Google Calendar** or **Google Meet**) to generate meeting invitations.
+Booking buttons open Cal.com, which handles scheduling. When you book, Cal.com collects your name, email address, chosen time and any message you add, and may create a calendar invitation (for example in Google Calendar or Google Meet).
 
-- **Service provider:** [Cal.com, Inc.](https://cal.com)  
-- **Data collected:** Name, email, selected appointment time, and any optional message you provide  
-- **Purpose:** Scheduling and managing appointments  
-- **Legal basis:** Consent (by submitting the booking form)  
-- **Third-party processing:** Data is handled under Cal.com’s privacy policy: [https://cal.com/privacy](https://cal.com/privacy)
+- **Provider:** [Cal.com, Inc.](https://cal.com), under [Cal.com's privacy policy](https://cal.com/privacy)
+- **Legal basis:** your consent, given when you submit a booking
+- **Storage:** booking details are held by Cal.com, not on this website
+:::
 
-No booking data is stored on this website’s servers. All information is processed directly by Cal.com.
-
+::: {.block}
 ## Disclaimer
 
-- The information provided here is for **informational purposes only**.  
-- While care is taken to ensure accuracy, **no guarantees are made** regarding completeness or suitability.  
-- Any external links do **not imply endorsement** of those sites.
+Information on these sites is general and provided in good faith; it isn't professional advice for your specific situation. Links to other sites don't imply endorsement.
 
-If you have concerns regarding your privacy or site content, please [contact me](contact.html).
-
+Questions about your data? [Get in touch](contact.qmd).
+:::

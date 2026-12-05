@@ -1,32 +1,31 @@
 ---
-title: Credits & Attributions
+title: "Image credits – Dr Ian Henry"
 ---
 
-# Image Credits & Attributions
+::: {.hero}
+# Image credits
 
-Some images on this site are sourced from **Creative Commons**, free stock image providers, or generated via AI tools. Transparency and proper attribution are provided where applicable.
+[Where the images on these sites come from.]{.lede}
+:::
 
-## Hero Images
+::: {.block}
+## Created for these sites
 
-| Image | Source / Method | License / Notes |
-|-------|----------------|----------------|
-| `hero-main.jpg` | [WikiMedia Commons](https://en.wikipedia.org/wiki/Mathematical_Bridge#/media/File:Queens'_College_-_Mathematical_Bridge.jpg) / Rafa Esteve | CC BY-SA 4.0 |
-| `hero-tutoring.jpg` | [Pexels](https://www.pexels.com/photo/pile-of-books-159866/) | CC0 / Free to use |
-| `hero-about.jpg` | [Unsplash](https://unsplash.com/photos/a-blue-abstract-background-with-lines-and-dots-pREq0ns_p_E) / [Conny Schneider](https://unsplash.com/@choys_) | Free to use under the Unsplash License|
-| `hero-coaching.jpg` | [Pexels](https://www.pexels.com/photo/close-up-photography-of-bulb-on-water-1213447/) | CC0 / Free to use |
-| `hero-consulting.jpg` | [Pexels](https://www.pexels.com/photo/an-artist-s-illustration-of-artificial-intelligence-ai-this-image-visualises-the-input-and-output-of-neural-networks-and-how-ai-systems-perceive-data-it-was-created-by-rose-pilkington-17485706/) | CC0 / Free to use |
+- **Logo:** owned by Dr Ian Henry.
+- **Figures and publication graphics:** made for these sites from Ian's career history and Google Scholar data.
+- **Portrait:** Ian's own photograph.
+:::
 
-## Other Images
+::: {.block}
+## Images used for link previews
 
-- Any additional images are either created by Dr Ian Henry or sourced from free-to-use libraries.  
+When the consulting, coaching or tutoring sites are shared on social media, these images may appear as the preview:
 
-**License Notes:**
+| Image | Source | Licence |
+|-------|--------|---------|
+| Consulting preview | [Pexels](https://www.pexels.com/photo/an-artist-s-illustration-of-artificial-intelligence-ai-this-image-visualises-the-input-and-output-of-neural-networks-and-how-ai-systems-perceive-data-it-was-created-by-rose-pilkington-17485706/), Rose Pilkington | Pexels licence, free to use |
+| Coaching preview | [Pexels](https://www.pexels.com/photo/close-up-photography-of-bulb-on-water-1213447/) | Pexels licence, free to use |
+| Tutoring preview | [Pexels](https://www.pexels.com/photo/pile-of-books-159866/) | Pexels licence, free to use |
 
-- All CC0 / public domain images are free to use without attribution, but attribution is provided where possible.  
-- Other images are used with permission or created in-house.  
-- AI-generated images are used under the respective AI tool’s terms and are intended solely for illustrative purposes.  
-
----
-
-If you believe any content here infringes copyright, or you would like additional attribution, please [contact me](contact.qmd) and I will correct it immediately.
-
+If you think anything here needs different attribution, please [get in touch](contact.qmd) and I'll correct it.
+:::
