@@ -1,17 +1,10 @@
 [
   {
-    "objectID": "credits.html#created-for-these-sites",
-    "href": "credits.html#created-for-these-sites",
-    "title": "Image credits – Dr Ian Henry",
-    "section": "Created for these sites",
-    "text": "Created for these sites\n\nLogo: owned by Dr Ian Henry.\nFigures and publication graphics: made for these sites from Ian’s career history and Google Scholar data.\nPortrait: Ian’s own photograph."
-  },
-  {
-    "objectID": "credits.html#images-used-for-link-previews",
-    "href": "credits.html#images-used-for-link-previews",
-    "title": "Image credits – Dr Ian Henry",
-    "section": "Images used for link previews",
-    "text": "Images used for link previews\nWhen the consulting, coaching or tutoring sites are shared on social media, these images may appear as the preview:\n\n\n\nImage\nSource\nLicence\n\n\n\n\nConsulting preview\nPexels, Rose Pilkington\nPexels licence, free to use\n\n\nCoaching preview\nPexels\nPexels licence, free to use\n\n\nTutoring preview\nPexels\nPexels licence, free to use\n\n\n\nIf you think anything here needs different attribution, please get in touch and I’ll correct it."
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact – Dr Ian Henry",
+    "section": "",
+    "text": "Get in touch\nFor leadership, advisory, speaking or collaboration, book a short call or send an email.\n\n Book a short call \n\n\nEmail: ian@drianhenry.co.uk\nLinkedIn: Dr Ian Henry"
   },
   {
     "objectID": "index.html",
@@ -56,6 +49,20 @@
     "text": "Get in touch\nI’m happy to talk about leadership, advisory work, speaking or collaboration.\n\nBook a short call Email ian@drianhenry.co.uk LinkedIn"
   },
   {
+    "objectID": "credits.html#created-for-these-sites",
+    "href": "credits.html#created-for-these-sites",
+    "title": "Image credits – Dr Ian Henry",
+    "section": "Created for these sites",
+    "text": "Created for these sites\n\nLogo: owned by Dr Ian Henry.\nFigures and publication graphics: made for these sites from Ian’s career history and Google Scholar data.\nPortrait: Ian’s own photograph."
+  },
+  {
+    "objectID": "credits.html#images-used-for-link-previews",
+    "href": "credits.html#images-used-for-link-previews",
+    "title": "Image credits – Dr Ian Henry",
+    "section": "Images used for link previews",
+    "text": "Images used for link previews\nWhen the consulting, coaching or tutoring sites are shared on social media, these images may appear as the preview:\n\n\n\nImage\nSource\nLicence\n\n\n\n\nConsulting preview\nPexels, Rose Pilkington\nPexels licence, free to use\n\n\nCoaching preview\nPexels\nPexels licence, free to use\n\n\nTutoring preview\nPexels\nPexels licence, free to use\n\n\n\nIf you think anything here needs different attribution, please get in touch and I’ll correct it."
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "Profile – Dr Ian Henry",
@@ -88,7 +95,7 @@
     "href": "about.html#writing-and-speaking",
     "title": "Profile – Dr Ian Henry",
     "section": "Writing and speaking",
-    "text": "Writing and speaking\n\nSeeing signals: I and Q from first principles, RadCom, September 2026\nUnderstanding FT8 through DNA-sequencing parallels, RadCom, May 2026\nTwo talks at the RSGB Convention, October 2026\nHow I think about data and AI in R&D\nScientific publications: selected papers and full list, or Google Scholar"
+    "text": "Writing and speaking\n\nSeeing signals: I and Q from first principles, RadCom, September 2026\nUnderstanding FT8 through DNA-sequencing parallels, RadCom, May 2026\nTwo talks at the RSGB Convention, October 2026\nWhat I’ve learned about data and AI in drug discovery\nScientific publications: selected papers and full list, or Google Scholar"
   },
   {
     "objectID": "about.html#get-in-touch",
@@ -96,34 +103,6 @@
     "title": "Profile – Dr Ian Henry",
     "section": "Get in touch",
     "text": "Get in touch\n\nBook a short call Email LinkedIn"
-  },
-  {
-    "objectID": "perspectives.html",
-    "href": "perspectives.html",
-    "title": "Perspectives – Dr Ian Henry",
-    "section": "",
-    "text": "Dr Ian Henry"
-  },
-  {
-    "objectID": "perspectives.html#six-lessons",
-    "href": "perspectives.html#six-lessons",
-    "title": "Perspectives – Dr Ian Henry",
-    "section": "Six lessons",
-    "text": "Six lessons\n\n\nData before models\nA model can only find what’s in the data you give it. It’s tempting to aim AI at the disease areas where data is thinnest, because that’s where the need feels greatest. Making data findable and reusable, with consent that patients and scientists both understand, isn’t exciting work. Everything else depends on it.\n\n\nFix the whole funnel\nSpeed up one step and the queue moves to the next. Faster molecule design means more molecules waiting to be made. More targets means more targets waiting to be validated. Figure 1 shows the effect.\n\n\nAI helps people judge\nThere’s no formula for a good target or a good biomarker: too many criteria, none with a fixed weight. What works is the machine surfacing patterns and an experienced scientist deciding what’s worth chasing. I like both roles written down, so nobody mistakes a ranking for a decision.\n\n\nPut data scientists in the team\nA central data group can end up building answers and then looking for questions. Put data scientists in the project team, at the table when decisions get made, and the work changes. At Max Planck, the projects that went best had a computational person in the first meeting.\n\n\nCheck what you already have\nBefore you build, buy or partner, find out what expertise and data already exist inside the organisation. In any large organisation it’s easy to miss what a team two floors up already does.\n\n\nMeasure what you want more of\nIf a programme is judged on cost alone, anything new that adds complexity gets cut, however promising. Patient experience and what the team learned deserve a line on the scorecard too."
-  },
-  {
-    "objectID": "perspectives.html#more-soon",
-    "href": "perspectives.html#more-soon",
-    "title": "Perspectives – Dr Ian Henry",
-    "section": "More soon",
-    "text": "More soon\nI’m writing a short series on AI in translational medicine, covering foundation models and embeddings, predictive biology, language models in research, FAIR data, and building AI capability. These are personal views, not my employer’s."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact – Dr Ian Henry",
-    "section": "",
-    "text": "Get in touch\nFor leadership, advisory, speaking or collaboration, book a short call or send an email.\n\n Book a short call \n\n\nEmail: ian@drianhenry.co.uk\nLinkedIn: Dr Ian Henry"
   },
   {
     "objectID": "publications.html#research-at-a-glance",
@@ -166,6 +145,27 @@
     "title": "Publications – Dr Ian Henry",
     "section": "Thesis",
     "text": "Thesis\n\nHenry I. Evolution of codon usage in bacteria. PhD thesis, University of Nottingham, 2007."
+  },
+  {
+    "objectID": "perspectives.html",
+    "href": "perspectives.html",
+    "title": "Perspectives – Dr Ian Henry",
+    "section": "",
+    "text": "Dr Ian Henry"
+  },
+  {
+    "objectID": "perspectives.html#six-lessons",
+    "href": "perspectives.html#six-lessons",
+    "title": "Perspectives – Dr Ian Henry",
+    "section": "Six lessons",
+    "text": "Six lessons\n\n\nData before models\nA model can only find what’s in the data you give it. It’s tempting to aim AI at the disease areas where data is thinnest, because that’s where the need feels greatest. Making data findable and reusable, with consent that patients and scientists both understand, isn’t exciting work. Everything else depends on it.\n\n\nFix the whole funnel\nSpeed up one step and the queue moves to the next. Faster molecule design means more molecules waiting to be made. More targets means more targets waiting to be validated. Figure 1 shows the effect.\n\n\nAI helps people judge\nThere’s no formula for a good target or a good biomarker: too many criteria, none with a fixed weight. What works is the machine surfacing patterns and an experienced scientist deciding what’s worth chasing. I like both roles written down, so nobody mistakes a ranking for a decision.\n\n\nPut data scientists in the team\nA central data group can end up building answers and then looking for questions. Put data scientists in the project team, at the table when decisions get made, and the work changes. At Max Planck, the projects that went best had a computational person in the first meeting.\n\n\nCheck what you already have\nBefore you build, buy or partner, find out what expertise and data already exist inside the organisation. In any large organisation it’s easy to miss what a team two floors up already does.\n\n\nMeasure what you want more of\nIf a programme is judged on cost alone, anything new that adds complexity gets cut, however promising. Patient experience and what the team learned deserve a line on the scorecard too."
+  },
+  {
+    "objectID": "perspectives.html#more-soon",
+    "href": "perspectives.html#more-soon",
+    "title": "Perspectives – Dr Ian Henry",
+    "section": "More soon",
+    "text": "More soon\nI’m writing a short series on AI in translational medicine, covering foundation models and embeddings, predictive biology, language models in research, FAIR data, and building AI capability. These are personal views, not my employer’s."
   },
   {
     "objectID": "privacy.html#analytics-and-cookies",
