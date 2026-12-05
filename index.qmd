@@ -138,7 +138,7 @@ I've built two functions from the ground up and led scientists across countries.
 :::
 :::
 
-[How I think about data and AI in R&D](perspectives.qmd){.card-link .more-link}
+[What I've learned about data and AI in drug discovery](perspectives.qmd){.card-link .more-link}
 :::
 
 ::: {.block}

@@ -101,7 +101,7 @@ Bacterial genomics and evolution.
 - *Seeing signals: I and Q from first principles*, RadCom, September 2026
 - *Understanding FT8 through DNA-sequencing parallels*, RadCom, May 2026
 - Two talks at the RSGB Convention, October 2026
-- [How I think about data and AI in R&D](perspectives.qmd)
+- [What I've learned about data and AI in drug discovery](perspectives.qmd)
 - Scientific publications: [selected papers and full list](publications.qmd), or [Google Scholar](https://scholar.google.com/citations?user=6sPzj5MAAAAJ)
 :::
 
