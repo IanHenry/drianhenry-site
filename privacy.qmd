@@ -1,5 +1,7 @@
 ---
 title: "Privacy"
+description: "How this site and its consulting, coaching and tutoring sites handle your data."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero}

@@ -1,5 +1,7 @@
 ---
 title: "Image credits"
+description: "Where the images on these sites come from."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero}
@@ -14,18 +16,7 @@ title: "Image credits"
 - **Logo:** owned by Dr Ian Henry.
 - **Figures and publication graphics:** made for these sites from Ian's career history and Google Scholar data.
 - **Portrait:** Ian's own photograph.
-:::
-
-::: {.block}
-## Images used for link previews
-
-When the consulting, coaching or tutoring sites are shared on social media, these images may appear as the preview:
-
-| Image | Source | Licence |
-|-------|--------|---------|
-| Consulting preview | [Pexels](https://www.pexels.com/photo/an-artist-s-illustration-of-artificial-intelligence-ai-this-image-visualises-the-input-and-output-of-neural-networks-and-how-ai-systems-perceive-data-it-was-created-by-rose-pilkington-17485706/), Rose Pilkington | Pexels licence, free to use |
-| Coaching preview | [Pexels](https://www.pexels.com/photo/close-up-photography-of-bulb-on-water-1213447/) | Pexels licence, free to use |
-| Tutoring preview | [Pexels](https://www.pexels.com/photo/pile-of-books-159866/) | Pexels licence, free to use |
+- **Link preview cards:** made for these sites from the portrait and logo.
 
 If you think anything here needs different attribution, please [get in touch](contact.qmd) and I'll correct it.
 :::

@@ -9,6 +9,12 @@ website:
   site-url: "https://drianhenry.co.uk"
   search: false
   favicon: images/favicon.ico
+  image: images/preview-card.jpg
+  open-graph:
+    site-name: "Dr Ian Henry"
+    locale: en_GB
+  twitter-card:
+    card-style: summary_large_image
   navbar:
     background: light
     logo: images/mark.png

@@ -4,10 +4,11 @@ description: "What Dr Ian Henry has learned about data and AI in drug discovery:
 author: "Dr Ian Henry"
 keywords: ["AI in drug discovery", "data strategy R&D", "FAIR data", "digital transformation pharma", "translational medicine"]
 canonical: "https://drianhenry.co.uk/perspectives"
-og-title: "Perspectives – Dr Ian Henry"
-og-description: "What twenty years across research computing and pharma R&D have taught me about data and AI."
-og-image: "images/headshot.jpg"
-twitter-card: "summary_large_image"
+open-graph:
+  description: "What twenty years across research computing and pharma R&D have taught me about data and AI."
+twitter-card:
+  description: "What twenty years across research computing and pharma R&D have taught me about data and AI."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero .hero-v2}

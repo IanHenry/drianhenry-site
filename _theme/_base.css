@@ -567,3 +567,6 @@ table { font-size: 0.97rem; }
 .hero-photo { width: 100%; max-width: 340px; justify-self: center; align-self: center; }
 .hero-photo img { aspect-ratio: 4 / 5; border-radius: 18px; }
 @media (max-width: 959px) { .hero-photo { max-width: 220px; justify-self: start; } }
+
+/* Cal.com floating booking button: hidden on phones, where it covered the hero buttons; every page has its own booking buttons */
+@media (max-width: 767.98px) { cal-floating-button { display: none !important; } }

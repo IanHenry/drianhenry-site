@@ -6,10 +6,11 @@ author: "Dr Ian Henry"
 title-block-style: none
 keywords: ["data science leader", "AI in drug development", "translational medicine", "biomarker discovery", "computational biology", "life sciences data strategy"]
 canonical: "https://drianhenry.co.uk/"
-og-title: "Dr Ian Henry – Data Science & AI Leader in Drug Development"
-og-description: "Data science and AI leadership for early drug development: multi-modal patient data turned into decisions on targets, biomarkers and trials."
-og-image: "images/headshot.jpg"
-twitter-card: "summary_large_image"
+open-graph:
+  description: "Data science and AI leadership for early drug development: multi-modal patient data turned into decisions on targets, biomarkers and trials."
+twitter-card:
+  description: "Data science and AI leadership for early drug development: multi-modal patient data turned into decisions on targets, biomarkers and trials."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero .hero-v2}

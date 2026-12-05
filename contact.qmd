@@ -1,5 +1,7 @@
 ---
 title: "Contact"
+description: "For leadership, advisory, speaking or collaboration, book a short call or send an email."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero}

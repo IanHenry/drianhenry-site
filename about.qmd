@@ -4,10 +4,11 @@ description: "Career profile of Dr Ian Henry, PhD, MBA, CMgr FCMI: Senior Direct
 author: "Dr Ian Henry"
 keywords: ["Dr Ian Henry", "data science leader", "pharmaceutical R&D", "MPI-CBG", "computational biology", "translational medicine"]
 canonical: "https://drianhenry.co.uk/about"
-og-title: "Profile – Dr Ian Henry"
-og-description: "Data science and AI leader in early drug development: career, credentials and selected outcomes."
-og-image: "images/headshot.jpg"
-twitter-card: "summary_large_image"
+open-graph:
+  description: "Data science and AI leader in early drug development: career, credentials and selected outcomes."
+twitter-card:
+  description: "Data science and AI leader in early drug development: career, credentials and selected outcomes."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero}
